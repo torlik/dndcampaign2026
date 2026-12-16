@@ -77,7 +77,8 @@ Save proficiencies: Cassian Dex, Int. Emily Con, Cha. Thorgar Str, Con. Billy Wi
 - Attack: Mace -1 (1d6 bludgeoning) — weak; uses spells.
 - Armor: Chain shirt, shield, AC 17. Languages: Common, Elvish, Goblin.
 - Gear: mace, holy symbol, priest's pack, healer's kit, thieves' tools. 27 gp.
-- Note: sheet mentions "Doksiban" (appearance/backstory field — possibly Hungarian-language Google Doc link, not extracted).
+- Backstory (separate file `William 'Billy' Vandeman.docx.pdf`): ~70-year-old lifelong con man, no craft or fighting skill, only a silver tongue. Told people what they wanted to hear. Posed as priest of many gods (healing, fertility, luck, death), favored fear-peddling most. Aging, luck fading, stories recycled for smaller pay. Tried fleecing a family he had conned before, posing as priest of Talos in a seaside town; locals and noble's men ambushed him. Cornered in alley, truly afraid for first time, prayed to any god (Helm, Lathander, Mystra, Talos, Leira). Fog came, armed men fell. **Leira**, goddess of illusion/deception, spoke in his mind and offered his life and real divine power for obedience and aiding her plans. He said yes instantly, no questions. Lightning ran through him. Lesson: Leira is not a god to lie in the name of lightly — "at least not too often".
+- Hooks: Trickery domain via Leira, unknown future demands from her, past victims and the seaside town noble hunting him, cynic turned real cleric, ambitious about new power. Sheet shows Human lvl 1 but story says ~70 yrs → confirm age with player.
 
 ## Party analysis
 
@@ -96,7 +97,7 @@ Save proficiencies: Cassian Dex, Int. Emily Con, Cha. Thorgar Str, Con. Billy Wi
 - **Hooks:** Cassian — thieves' guild past, hates halflings, loves dogs. Thorgar — dire wolf massacre, Stormwolf Fang. Emily/Billy backstory — ask players.
 
 ## To check with players
-1. Billy: backstory ("Doksiban" field), Lucky usage.
+1. Billy: confirm age (~70?), Lucky usage.
 2. Cassian: sheet edition, XP, backstory language (Hungarian).
 3. Thorgar: shield vs greataxe choice.
 4. All: Party connection / why together; goblin prison hook from session 1.
