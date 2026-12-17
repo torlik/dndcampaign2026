@@ -1,6 +1,6 @@
 # Session 1: What the Cage Remembers (GM Notes)
 
-GM only. Rules: 2024 (5.5e). Full stat blocks, coordinates and tactics are in `Session 1 Encounters.md`. The full story, pact rules and TODOs are in `Campaign Story.md`; where this file and that one conflict, `Campaign Story.md` wins.
+GM only. Rules: 2024 (5.5e). Full stat blocks, coordinates and tactics are in `Session 1 Encounters.md`. The full story, pact rules and TODOs are in `../Campaign Story.md`; where this file and that one conflict, `../Campaign Story.md` wins.
 
 ## The secret truth (short version)
 
@@ -35,7 +35,7 @@ Goals:
 
 ## Map and room key
 
-40 by 24 grid, 5 ft a square. GM map: `maps/goblin-prison.gm.png`. Player map: `maps/goblin-prison.player.png`. Rooms 1 to 8 are old fitted stonework that predates the goblins; room 9, room 10 and the passages are goblin-dug cave.
+40 by 24 grid, 5 ft a square. GM map: `../maps/goblin-prison.gm.png`. Player map: `../maps/goblin-prison.player.png`. Rooms 1 to 8 are old fitted stonework that predates the goblins; room 9, room 10 and the passages are goblin-dug cave.
 
 | # | Room | What is in it |
 |---|---|---|
@@ -65,7 +65,7 @@ Goals:
 Each room has one job: give the players something to try, something to find, or something to laugh at.
 
 ### Room 1, Cell A: waking up
-- Read the opening from `Session 1 Read Aloud.txt` (English and Hungarian).
+- Read the opening from `Session 1 Read Aloud.txt` (Hungarian).
 - Hand each player their private tavern fragment from the same file and let them decide what to do with it (share, keep secret, compare). Different taverns, different nights, same stranger, a round of drinks, a laugh, no face.
 - The scratched wall (pin a) holds old marks worn smooth at shoulder height, as if something leaned there for a very long time. One fresher scratch is a single word: **escape**.
 - First memory flash comes as comparing notes. Each player may recall one faint fragment of a tavern (a hearth, a fiddler, a round of drinks, a laugh), but **each in a different tavern, on a different night**. Nobody recalls the face of the stranger who bought the round. The match in shape (same stranger, same drinks) is the first clue they were taken the same way.
@@ -155,20 +155,20 @@ The closing image. They step out into the night with no idea where they are. End
 - The altar hourglass, if they took it, doing something faint and unsettling as the sun rises.
 - A rider passing in the distance, wearing a symbol that makes one PC's stomach turn.
 
-**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from inside the missing time, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. GM notes (English):
+**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from the moments before the abduction or just after it, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. GM notes (English):
 
-| Player | Card gist | Question raised |
+| Player | Card gist (moment before or just after the abduction) | Question raised |
 |---|---|---|
-| Cassian | Writing entries in a ledger he does not remember; a cold hand says "Keep writing. It likes it when the numbers agree." | What was he recording, and for whom? |
-| Emily | Kneeling in a chalk circle, her wild magic pressed down like a lid; a hooded figure asks "Do they dream?"; her cloak shows a constellation she has never seen. | Who suppressed her magic, and why a circle? |
-| Thorgar | A wolf's growl through a wall; the Stormwolf Fang is gone; someone says "Sit. Sleep now." He obeys and is ashamed. | What sat him down when nothing else ever has? |
-| Billy | A fainter version of Leira's sweet voice: "Do not wake yet. Not yet. He is not finished."; a stranger's laugh; a coin that never lands. | Is Leira keeping him asleep, or is someone else speaking in her voice? |
+| Cassian | Leaving the tavern, the stranger reads the page he was copying: "Nice handwriting. We will need it." A guild-ringed hand counts coins at the alley end. | Who in his guild sold him, and what did Ordec want with a scribe? |
+| Emily | The stranger knows her name. Her wild fire flares but the sparks hang in the air like frozen stars. "Beautiful. Exactly what I was looking for." | What stopped her fire, and what does the stranger want from her magic? |
+| Thorgar | Rage will not come, legs will not obey. The stranger kneels: "Is anyone waiting for you?" A wolf howls far off. Someone strips the Fang from his neck. | Why was he chosen, and who now holds the Fang? |
+| Billy | The stranger drinks to his health, the old trick turned on him. Billy prays and nothing answers, Leira's voice silent. A coin spins and never lands. "I heard you were special, reverend." | Why is Leira silent, and how did the stranger know him? |
 
 Notes:
 - Write one more small flash per session (a smell, a name, a reflex) to keep the mystery dripping.
-- Emily's card hints at a seal on her magic; her Wild Magic subclass at level 3 can pay this off.
-- Thorgar's card ties to his dire wolf trauma, no direct answer.
-- Billy's card keeps Leira ambiguous. Decide before session 2 whether she knows.
+- Emily's card shows time magic stopping her wild fire; her Wild Magic subclass at level 3 can pay this off.
+- Thorgar's card ties to his dire wolf trauma and the lost Fang, no direct answer.
+- Billy's card shows Leira silent. The devil masks his disappearance; Leira's reaction is left for a later session.
 
 **Leveling pace.** Milestone leveling.
 - Level 2 after session 1 and level 3 after session 2.

@@ -1,6 +1,6 @@
 # Session 1 — What the Cage Remembers: Encounters
 
-Rules: 2024 (5.5e). Party: 4 level-1 PCs (Cassian Rogue, Emily Sorcerer, Thorgar Barbarian, Billy Cleric). Coordinates use the GM map grid (col, row), origin top-left, 1 square = 5 ft. Map: `maps/goblin-prison.gm.png` (GM), `maps/goblin-prison.player.png` (no spoilers; source `maps/goblin-prison.map`).
+Rules: 2024 (5.5e). Party: 4 level-1 PCs (Cassian Rogue, Emily Sorcerer, Thorgar Barbarian, Billy Cleric). Coordinates use the GM map grid (col, row), origin top-left, 1 square = 5 ft. Map: `../maps/goblin-prison.gm.png` (GM), `../maps/goblin-prison.player.png` (no spoilers; source `../maps/goblin-prison.map`).
 
 ## Starting gear
 

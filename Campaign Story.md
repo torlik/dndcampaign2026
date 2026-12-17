@@ -1,6 +1,6 @@
 # Campaign Story (GM only)
 
-Source of truth for the plot. `Session 1 GM Notes.md` carries a short version for session 1; where the two conflict, this file wins.
+Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short version for session 1; where the two conflict, this file wins.
 
 ## The truth
 
