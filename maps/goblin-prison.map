@@ -1,0 +1,64 @@
+# Goblin Holding Pen - map source. Edit this file, then run: python tools/render_map.py maps/goblin-prison.map
+title: Goblin Holding Pen
+subtitle: Session 1, What the Cage Remembers
+scale: 1 square = 5 ft
+# Legend (grid chars). Columns 0-39 left to right, rows 0-23 top to bottom.
+# Terrain: # rock | . old stone floor | , goblin-dug cave | ~ knee-deep water | _ outside (night)
+# Doors (sit on a floor tile; orientation automatic): + wooden | = barred cell door | L locked
+# Furniture (touching same chars merge into one piece):
+#   T table | b bench | h shelf | B straw bed | K wood bunk | c crate | o barrel/bucket | s stool | r rat
+#   P pillar | F brazier/firepit | C cauldron | S skeleton | A altar+hourglass | t bone totem | H throne
+#   $ loot heap | R weapon rack | p plank walkway | * wall torch | G drain grate | X party start (GM only)
+grid:
+########################################
+########################################
+#......#...#############################
+#.SSS..#...#t......t####################
+#......=..*#........####################
+#......#...#....A...###############,,,,_
+#......#...#........###############,,,,_
+########...#t......t#####,,,,,,####,,,,_
+#......#...####L########,,,,,,,,H##,,,,_
+#......#...#KK....KK###,,P,,,,,,H,,,,,,_
+#......=...#...bbb.R###,,,,,,,,,,##,,,,_
+#BB..r.#...#...TTT.R###,,,,F,,,,,##,,,,_
+#BB.r..#...+...TTT..,,,,,,,,,P,,,##,,,,_
+########TTs#...bbb..###,,,,,,,,,,#######
+#BB...o#s..#........###,,,,,,,,,,#######
+#......#..*#KK....oo###,,,,P,,,,,#######
+#..XXX.=...####+########P,,,,,,$$#######
+#BB.BB.#...#...hhhhh#####,,,,,,#########
+#......#...+........####################
+#########+##..C.TTT.####################
+###~~~~~~pp#.......c####################
+###G~~~~~pp+......c.####################
+###~~~~~~pp#############################
+########################################
+end
+# Room labels: number | col,row | name | gm-note
+rooms:
+1 | 3,15 | Cell A | party wakes here
+2 | 3,10 | Cell B | cheerful prisoner
+3 | 3,4 | Cell C | bones and a sign
+4 | 9,8 | Cell-block hall | guard table
+5 | 15,14 | Guard room | gear chest, rules sheet
+6 | 15,3 | Shaman's den | locked, Nizzik
+7 | 15,19 | Larder and kitchen | rations
+8 | 6,21 | Cistern | the dripping
+9 | 27,13 | Chief's den | boss, exit chokepoint
+10 | 37,8 | Cave mouth | the way out
+end
+# Points of interest (GM only): letter | col,row | text
+pins:
+a | 1,15 | scratched wall: IT REMEMBERS
+b | 6,15 | rusted hinge, DC 12
+c | 7,4 | goblin sign RESTING. DO NOT FEED.
+d | 15,9 | key to shaman door, Perception DC 10
+e | 16,5 | altar hourglass
+f | 3,21 | drain grate, bolted from outside
+g | 31,16 | chief's loot heap
+end
+# Decorations: circle | col,row | radius in squares (centre of the tile)
+decor:
+circle | 16,5 | 3
+end

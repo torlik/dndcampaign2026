@@ -17,7 +17,7 @@ Source: sheets in `Player Characters/`, plus player-supplied notes for Emily.
 | Passive Perception | 11 | 11 | 13 | 15 |
 | Prof bonus | +2 | +2 | +2 | +2 |
 
-Rules edition: Cassian = 2014-style sheet (Halfling, Scribe-ish); other three = 2024 (5.5e) sheets. Check Cassian's sheet for edition consistency.
+Rules edition: all characters use 2024 (5.5e) rules (confirmed by GM).
 
 ## Ability scores
 
@@ -98,6 +98,6 @@ Save proficiencies: Cassian Dex, Int. Emily Con, Cha. Thorgar Str, Con. Billy Wi
 
 ## To check with players
 1. Billy: confirm age (~70?), Lucky usage.
-2. Cassian: sheet edition, XP, backstory language (Hungarian).
+2. Cassian: XP, backstory language (Hungarian).
 3. Thorgar: shield vs greataxe choice.
 4. All: Party connection / why together; goblin prison hook from session 1.
