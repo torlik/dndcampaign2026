@@ -1,0 +1,176 @@
+# Session 1: What the Cage Remembers (GM Notes)
+
+GM only. Rules: 2024 (5.5e). Full stat blocks, coordinates and tactics are in `Session 1 Encounters.md`. The full story, pact rules and TODOs are in `Campaign Story.md`; where this file and that one conflict, `Campaign Story.md` wins.
+
+## The secret truth (short version)
+
+The party is the fuel for a stolen god's prison. Kronnos, neutral god of time (older names: the Ledger-Keeper, the Keeper of Hours), is imprisoned in Avernus. Ordec Vail made a deal with him to save his wife, then dodged the price (accelerated aging) by making a second deal with a devil. The devil imprisoned Kronnos, gave Ordec part of his power, and gets the party's souls to feed on. The devil also siphons some of Kronnos's powers for itself (hidden angle).
+
+- **The party:** each was taken from a different tavern on a different night, drunk. They are held in a prison inside a time bubble. They do not age there. About **100 years** have passed outside.
+- **The memory spell:** time magic stolen from Kronnos. It wears off with time; the hooded one (Ordec or an agent) visits monthly to re-cast it. Remembering weakens the link between the souls and the devil, but never breaks it.
+- **The pact:** the devil needs the souls' bodies alive. If **all** the souls die, the pact breaks and Kronnos is freed. A single death changes nothing.
+- **The goblins:** hired muscle with three orders: don't kill the prisoners (bodies must stay alive), don't talk about "before" (memory must stay suppressed), keep them weak. They do not know why. A hooded contact pays them monthly.
+- **Ordec** and **the devil** do not appear in session 1.
+
+**What the players believe:** they remember their names and origins, plus one faint, partial memory of a tavern night. They think weeks or months are missing. The truth is a century, and that stays hidden for now.
+
+## Session at a glance
+
+About 4.5 to 5 hours of scenes, from waking in a cell to stepping out of the cave at night. Ends with the party at level 2. Leave about an hour spare for introductions, rules questions and breaks.
+
+| Beat | Rooms | Time | Payoff |
+|---|---|---|---|
+| 1. Wake-up | 1 | 30 min | Premise, strangers in a cell, first memory flash |
+| 2. Break out, hall and side cells | 1, 4, 2, 3 | 45 min | The "please don't die" gambit, the cheerful prisoner, first comedy |
+| 3. Guard room | 5 | 60 min | Gear, the key, the goblins' rules sheet |
+| 4. Detours | 7, 8, 6 | 30 to 60 min | Nizzik the shaman, the altar hourglass |
+| 5. Chief's den | 9 | 60 min | Boss encounter, the slip, the seal on the loot |
+| 6. Cave mouth | 10 | 30 to 40 min | First night outside, memory cards, level 2 |
+
+Goals:
+- Establish the amnesia and the strangers-in-a-cell dynamic.
+- Deliver a level-1-fair escape that works for any party mix.
+- Plant the mystery threads and answer none of them.
+- End on an image, not a decision.
+
+## Map and room key
+
+40 by 24 grid, 5 ft a square. GM map: `maps/goblin-prison.gm.png`. Player map: `maps/goblin-prison.player.png`. Rooms 1 to 8 are old fitted stonework that predates the goblins; room 9, room 10 and the passages are goblin-dug cave.
+
+| # | Room | What is in it |
+|---|---|---|
+| 1 | Cell A | Party start: three straw beds, a bucket, scratched wall |
+| 2 | Cell B | The cheerful prisoner, straw, two rats |
+| 3 | Cell C | A skeleton and a goblin-made sign |
+| 4 | Cell-block hall | Guard table, two stools, two torches |
+| 5 | Guard room | Three bunks, table, weapon rack, barrels |
+| 6 | Shaman's den | Locked door, chalk circle, altar, bone totems |
+| 7 | Larder and kitchen | Firepit, cauldron, shelves, crates |
+| 8 | Cistern | Knee-deep water (difficult terrain), plank walkway, drain grate |
+| 9 | Chief's den | Throne, four pillars for cover, brazier, loot heap |
+| 10 | Cave mouth | The way out, night outside |
+
+| Pin | Where | What |
+|---|---|---|
+| a | Room 1 | Scratched wall: old marks worn smooth, one fresher word |
+| b | Room 1 | Rusted door hinge on the cell door |
+| c | Room 3 | The goblins' sign on the bars |
+| d | Room 5 | Key to the shaman's door, on a nail |
+| e | Room 6 | The altar hourglass |
+| f | Room 8 | Drain grate to the outside |
+| g | Room 9 | The chief's loot heap |
+
+## Running notes by room
+
+Each room has one job: give the players something to try, something to find, or something to laugh at.
+
+### Room 1, Cell A: waking up
+- No read-aloud opening text written yet (see Open questions). Ask each player the one loaded question: **what is the last thing you remember?**
+- The scratched wall (pin a) holds old marks worn smooth at shoulder height, as if something leaned there for a very long time. One fresher scratch reads **IT REMEMBERS**.
+- First memory flash comes as comparing notes. Each player may recall one faint fragment of a tavern (a hearth, a fiddler, a round of drinks, a laugh), but **each in a different tavern, on a different night**. Nobody recalls the face of the stranger who bought the round. The match in shape (same stranger, same drinks) is the first clue they were taken the same way.
+- Ways out: work the rusted hinge loose (pin b, DC 12, with a scrap of bone or a bent nail), or the "please don't die" gambit. The goblins have orders that nobody dies, so a PC playing dead (Deception DC 10) makes the guard panic and open the cell to check.
+
+### Rooms 4, 2, 3: hall and side cells
+- Two goblins argue over whose turn it is to feed "the meat", and they are not careful about who is listening. Optional clue: one mutters that this shift has been in his family for generations (literally true).
+- Cell B: a cheerful prisoner who insists it has been "a few weeks" and is unreliable about time. He knows the guard routines and the larder, will follow the party, and will not fight. Leaving him behind costs nothing.
+- Cell C: a skeleton, and a sign on the bars reading "RESTING. DO NOT FEED." The goblins have checked three times.
+
+### Room 5, Guard room
+- Weapons on the rack: a short sword, daggers and a shortbow with a few arrows, enough to arm a fighter without handing out magic.
+- A rules sheet is nailed to the wall: "1. NO KILLING. 2. NO TALKING ABOUT BEFORE. 3. NO KILLING (SERIOUS)."
+- The key to the shaman's door hangs on a nail (pin d, Perception DC 10). A thief can pick the lock instead.
+
+### Rooms 7 and 8: larder and cistern
+- The larder has rations and small loot. Nothing here is essential.
+- The cistern drain grate (pin f) is bolted from outside. Moonlight shows at the far end of a 30 ft pipe. It is a tease: the outside is real, and not yet reachable.
+
+## Memory flashes to hand out
+
+One per player, spread across rooms.
+- Room 1: the tavern fragments (spilled ale, tallow smoke, a stranger's laugh, no face), each in a different place.
+- Room 5, at the weapon rack: a character's hands move before they decide to.
+- Room 6, at the altar hourglass: vision swims, and a word sits on the tip of the tongue.
+- Room 9, at the boss's slip: one player hears a voice say "sleep now."
+
+## Encounters (2024 rules)
+
+All fights scale by goblin count, so they flex with four or five level 1 characters of any class mix. Stat blocks and positions are in `Session 1 Encounters.md`.
+
+| Encounter | Four players | Five players | Notes |
+|---|---|---|---|
+| Hall guards (room 4) | 2 Goblin Warriors | 3 Goblin Warriors | One is half asleep; easy to ambush or bypass |
+| Guard room (room 5) | 4 Goblin Warriors | 5 Goblin Warriors | One asleep, one drunk; stealth, a lure or a fight all work |
+| Chief's den (room 9) | Goblin Boss + 2 Goblin Warriors | Goblin Boss + 3 Goblin Warriors | Pillars give cover; the passage to the exit is one square wide |
+| Nizzik (room 6) | Social encounter | Social encounter | Fallback stat block in the encounters file |
+
+Difficulty check: by the 2024 XP budget, four Warriors (200 XP) is a low-difficulty fight for four level 1 characters, and a Boss plus two Warriors (300 XP) is moderate. Level 1 characters are fragile, so expect it to feel harder than the math says.
+
+Tactics and comic beats:
+- Goblins are dangerous in numbers and ridiculous one by one. They flee, argue over loot mid-fight, and one tries to surrender badly.
+- The Goblin Boss can swap a nearby goblin into the way of a hit. Play it as a boss shoving a minion forward.
+- The chief is out of his depth with "special" prisoners. He would rather negotiate than fight, and his own goblins keep undermining him.
+- During the fight, the boss blurts: "If you lot ever remember--" and a goblin shushes him. Let it land, then move on.
+
+## Nizzik the shaman (room 6)
+
+Nizzik is the one goblin who understands that this job is above his pay grade, and the party can talk to him instead of fighting him.
+
+- **Who he is.** Once a month he re-chalks the circle and recites words from a scroll he cannot read. He memorized the sounds and is never sure he gets them right. He fears the hooded one far more than the party.
+- **First contact.** He bolted the door from inside when he heard the commotion. The key from the nail (pin d) still opens it, but he will be shrieking behind the door first.
+- **Getting him to talk.** Persuasion DC 12 calms him and earns one answer; each extra offer or piece of leverage earns another. Insight DC 10 tells them he is terrified of someone else. If he panics, he does not die: he runs to the chief's den and warns the boss, so room 9 starts with the goblins ready.
+- **What he can tell them (half-answers only):**
+  - The hooded one comes once a month at dusk, pays in silver with a seal, smells of ink and cold, and never shows a face.
+  - The hooded one always asks the same question: "Do they dream?"
+  - The chalk circle is worn into the stone under the chalk. He will not say how long it has been used, and he does not give a number.
+  - He has never been told why, and he is careful not to wonder.
+- **The altar hourglass (pin e).** The tool for the monthly "maintenance": an hourglass of dark glass and old brass, too fine and too old for a goblin warren, inscribed in a script that makes everyone's vision swim. It channels the stolen time magic that keeps the memory spell going. Nizzik turns it once a month and swears the sand has never run out. If the party takes it, the monthly re-cast lapses, the spell wears off faster, and a clock starts: the hooded one notices at the next visit. If they leave it, nothing changes.
+- **Props for dark humor.** His maintenance log reads "Prisoners: still alive. Asked nothing. Said nothing. Good." If the talk goes badly, he falls back on a Goblin Warrior stat block with a cantrip or two.
+
+## Mystery threads and the century twist
+
+Session 1 plants six seeds and answers none of them.
+
+| Seed | Where | What the players get | What stays hidden |
+|---|---|---|---|
+| IT REMEMBERS | Room 1, pin a | A warning scratched into the wall, in a hand that may be one of theirs | Who wrote it (TODO), and that the Ledger-Keeper is Kronnos, a god of time |
+| The faint tavern memory | Room 1, memory cards | Each PC half-remembers a tavern night: a hearth, a fiddler, a round of drinks, a stranger's laugh, no face | Same stranger (Ordec), different taverns, different nights; what the drinks did |
+| The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it channels stolen time magic and powers the memory spell |
+| The boss's slip | Room 9 | "If you lot ever remember--" | Why remembering matters |
+| The seal on the loot | Room 9, pin g | A wax seal with a contract glyph that matches no church | That it is the devil's mark |
+| "Do they dream?" | Room 6, Nizzik | The hooded one's one recurring question | Whether a god or a devil is whispering in their dreams |
+
+Protecting the century twist:
+- No NPC gives a hard duration. Keep every early reference to time vague ("a while", "some time now"). Never say "years" or "century".
+- Use physical wrongness instead of dialogue: the worn chalk circle, the smoothed wall, a prisoner who has lost count, goblin "family shifts".
+- Let the players assume months. The gap between that assumption and the truth is the later reveal, so nothing should need a retcon.
+- Never say Kronnos, and keep "time" away from the Ledger-Keeper's name until the reveal.
+
+## Ending and level-ups
+
+The session ends at the cave mouth with everyone reaching level 2, so the players can level up between sessions.
+
+The closing image. They step out into the night with no idea where they are. End on one of these, not on a decision:
+- Smoke on the horizon from a village, with first human contact waiting.
+- The altar hourglass, if they took it, doing something faint and unsettling as the sun rises.
+- A rider passing in the distance, wearing a symbol that makes one PC's stomach turn.
+
+**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. It is a single clear fragment from inside the missing time, different for each character, that raises a question and answers none. Written: see `Session 1 Memory Cards.md`.
+
+**Leveling pace.** Milestone leveling.
+- Level 2 after session 1 and level 3 after session 2.
+- From then on, about one level every two sessions.
+- Each level also marks memory returning, which weakens the soul link. Billy cannot contact Leira until enough memory is back (probably level 3).
+- Keep small unexplained flashes (a smell, a name, a reflex) going every session, so the mystery keeps dripping when level-ups space out.
+
+## Open questions and prep
+
+- [ ] Write the read-aloud opening text for room 1, including the faint tavern memory (English and Hungarian). It must say different taverns, different nights.
+- [ ] Name the cheerful prisoner in Cell B (placeholder: Pip Thistledown).
+- [ ] Pick the closing image for the cave mouth.
+- [ ] Decide what happens if the party takes the altar hourglass: does the clock start? Suggested yes: hooded rider appears in session 2.
+- [ ] Confirm Ordec Vail as the name, or replace it.
+- [ ] Name and look of the devil (placeholder: the Broker).
+- [ ] Who wrote IT REMEMBERS: a PC on an earlier waking, Kronnos through dreams, or left open.
+- [ ] Where the prison sits in the world, and what lies outside the cave (note: a century has passed).
+- [ ] Plan the Kronnos reveal: where and when the names Keeper of Hours and Kronnos first appear.
+- [ ] Print GM map and player map (or share screen).
