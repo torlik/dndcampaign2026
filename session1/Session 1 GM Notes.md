@@ -155,7 +155,20 @@ The closing image. They step out into the night with no idea where they are. End
 - The altar hourglass, if they took it, doing something faint and unsettling as the sun rises.
 - A rider passing in the distance, wearing a symbol that makes one PC's stomach turn.
 
-**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. It is a single clear fragment from inside the missing time, different for each character, that raises a question and answers none. Written: see `Session 1 Memory Cards.md`.
+**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from inside the missing time, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. GM notes (English):
+
+| Player | Card gist | Question raised |
+|---|---|---|
+| Cassian | Writing entries in a ledger he does not remember; a cold hand says "Keep writing. It likes it when the numbers agree." | What was he recording, and for whom? |
+| Emily | Kneeling in a chalk circle, her wild magic pressed down like a lid; a hooded figure asks "Do they dream?"; her cloak shows a constellation she has never seen. | Who suppressed her magic, and why a circle? |
+| Thorgar | A wolf's growl through a wall; the Stormwolf Fang is gone; someone says "Sit. Sleep now." He obeys and is ashamed. | What sat him down when nothing else ever has? |
+| Billy | A fainter version of Leira's sweet voice: "Do not wake yet. Not yet. He is not finished."; a stranger's laugh; a coin that never lands. | Is Leira keeping him asleep, or is someone else speaking in her voice? |
+
+Notes:
+- Write one more small flash per session (a smell, a name, a reflex) to keep the mystery dripping.
+- Emily's card hints at a seal on her magic; her Wild Magic subclass at level 3 can pay this off.
+- Thorgar's card ties to his dire wolf trauma, no direct answer.
+- Billy's card keeps Leira ambiguous. Decide before session 2 whether she knows.
 
 **Leveling pace.** Milestone leveling.
 - Level 2 after session 1 and level 3 after session 2.
