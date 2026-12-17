@@ -65,8 +65,9 @@ Goals:
 Each room has one job: give the players something to try, something to find, or something to laugh at.
 
 ### Room 1, Cell A: waking up
-- No read-aloud opening text written yet (see Open questions). Ask each player the one loaded question: **what is the last thing you remember?**
-- The scratched wall (pin a) holds old marks worn smooth at shoulder height, as if something leaned there for a very long time. One fresher scratch reads **IT REMEMBERS**.
+- Read the opening from `Session 1 Read Aloud.txt` (English and Hungarian).
+- Hand each player their private tavern fragment from the same file and let them decide what to do with it (share, keep secret, compare). Different taverns, different nights, same stranger, a round of drinks, a laugh, no face.
+- The scratched wall (pin a) holds old marks worn smooth at shoulder height, as if something leaned there for a very long time. One fresher scratch is a single word: **escape**.
 - First memory flash comes as comparing notes. Each player may recall one faint fragment of a tavern (a hearth, a fiddler, a round of drinks, a laugh), but **each in a different tavern, on a different night**. Nobody recalls the face of the stranger who bought the round. The match in shape (same stranger, same drinks) is the first clue they were taken the same way.
 - Ways out: work the rusted hinge loose (pin b, DC 12, with a scrap of bone or a bent nail), or the "please don't die" gambit. The goblins have orders that nobody dies, so a PC playing dead (Deception DC 10) makes the guard panic and open the cell to check.
 
@@ -132,7 +133,7 @@ Session 1 plants six seeds and answers none of them.
 
 | Seed | Where | What the players get | What stays hidden |
 |---|---|---|---|
-| IT REMEMBERS | Room 1, pin a | A warning scratched into the wall, in a hand that may be one of theirs | Who wrote it (TODO), and that the Ledger-Keeper is Kronnos, a god of time |
+| "escape" | Room 1, pin a | A single word scratched into the wall, in a hand that may be one of theirs | Who wrote it (left open), and that the Ledger-Keeper is Kronnos, a god of time |
 | The faint tavern memory | Room 1, memory cards | Each PC half-remembers a tavern night: a hearth, a fiddler, a round of drinks, a stranger's laugh, no face | Same stranger (Ordec), different taverns, different nights; what the drinks did |
 | The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it channels stolen time magic and powers the memory spell |
 | The boss's slip | Room 9 | "If you lot ever remember--" | Why remembering matters |
@@ -164,12 +165,12 @@ The closing image. They step out into the night with no idea where they are. End
 
 ## Open questions and prep
 
-- [ ] Write the read-aloud opening text for room 1, including the faint tavern memory (English and Hungarian). It must say different taverns, different nights.
+- [ ] Proofread the Hungarian opening (draft).
 - [ ] Name the cheerful prisoner in Cell B (placeholder: Pip Thistledown).
 - [ ] Pick the closing image for the cave mouth.
 - [ ] Decide what happens if the party takes the altar hourglass: does the clock start? Suggested yes: hooded rider appears in session 2.
 - [ ] Confirm Ordec Vail as the name, or replace it.
-- [ ] Who wrote IT REMEMBERS: a PC on an earlier waking, Kronnos through dreams, or left open.
+- [ ] Who scratched "escape": a PC on an earlier waking, someone before them, or left open.
 - [ ] Where the prison sits in the world, and what lies outside the cave (note: a century has passed).
 - [ ] Plan the Kronnos reveal: where and when the names Keeper of Hours and Kronnos first appear.
 - [ ] Print GM map and player map (or share screen).

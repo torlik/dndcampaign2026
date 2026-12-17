@@ -80,7 +80,7 @@ Source of truth for the plot. `Session 1 GM Notes.md` carries a short version fo
 3. **Devil's power grab, details.** Which of Kronnos's powers does it take (time, debt, oaths)? How much does it already hold? What does it do with them, and what is the danger if Kronnos stays imprisoned long (e.g. devil can rewrite contracts or time)? Does Ordec realise?
 4. **What survives 100 years.** Which organizations, places and legacies persist (Emily's syndicate, Cassian's guild, Thorgar's tribe, Leira's temples)? Design per PC, plus the world as it is now (map, politics, tech).
 5. **Ssethkorr's look and fight.** Chain Devil base (CR 8). Look idea: a gaunt ledger-clerk figure with chains for fingers that clink like coins. Add a Kronnos-power twist (e.g. time-slowing chains, one reaction rewind) and plan hunter servants (barbed devils, imps) for earlier levels.
-6. **Who wrote IT REMEMBERS** on the cell wall.
+6. **Who scratched "escape"** on the cell wall (left open; a PC on an earlier waking, someone before them, or no one).
 7. **Memory event list.** Plan which storyline ends give a memory event, and what each one reveals and unlocks (one per PC, and a shared one).
 8. **Where Kronnos is held in Avernus** and how the party gets there.
 9. **Reveal plan:** where and when the names Keeper of Hours and Kronnos first appear.
