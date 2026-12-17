@@ -7,7 +7,7 @@ Source of truth for the plot. `Session 1 GM Notes.md` carries a short version fo
 ### Cast
 - **Kronnos** (true name, never spoken before the reveal): neutral god of time. Older names: the Ledger-Keeper, the Keeper of Hours. Currently imprisoned somewhere in Avernus (or similar). He is the true victim of this story and will be grateful to the party when freed.
 - **Ordec Vail** (working name): mortal, looks 30. Does not age. His wife does not age either.
-- **The devil** (placeholder: the Broker): feeds on the party's souls. Hidden angle: it also siphons some of **Kronnos's powers** for itself, not just souls. Ordec thinks he is getting a fair deal; the devil is quietly growing stronger on a god's stolen power.
+- **The devil: Ssethkorr** (a **Chain Devil**, CR 8, the party's boss fight around level 6 or 7; "the Broker" is a title other fiends may use): feeds on the party's souls. Hidden angle: it also siphons some of **Kronnos's powers** for itself, not just souls. Ordec thinks he is getting a fair deal; the devil is quietly growing stronger on a god's stolen power.
 - **The hooded one**: monthly visitor to the prison. Smells of ink and cold, no face. Ordec himself or his agent. Re-casts the memory spell.
 
 ### Timeline
@@ -49,6 +49,13 @@ Source of truth for the plot. `Session 1 GM Notes.md` carries a short version fo
 - **Thorgar:** lone wanderer. No tribe, no one to miss him, easy to take.
 - **Billy:** Leira's bargain. Leira's lightning marked his soul, which made it potent. Ordec took him **years later**, not right after the bargain. Ordec was born well before the lightning, so no time-travel trick is needed. In the gap Billy served Leira (as her cleric). No link between Leira and Kronnos is needed. Ordec simply ran into him in a tavern by chance and recognised a potent, marked soul. Leira is unaware of Billy's location: the devil masks his disappearance with a **false death** (Leira and the world believe Billy died). Staging details and Leira's reaction come later. Billy cannot contact Leira until he regains enough memory (probably level 3).
 
+### How memories return
+- **Memory events = level-ups.** Memories return usually at the **end of a session**, or at the **end of a storyline** the GM builds. Each return is a level-up: the players remember past experiences and regain powers.
+- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2.
+- Each return also weakens the soul link slightly (it never breaks fully) and may shrink soul-glow.
+- Between events, small unexplained flashes (a smell, a name, a reflex) keep the mystery going.
+- Link to Billy: he cannot contact Leira until enough memory is back (probably level 3).
+
 ### Endgame
 - Free Kronnos and live to tell the tale.
 - Ordec can be left alive or killed.
@@ -72,8 +79,8 @@ Source of truth for the plot. `Session 1 GM Notes.md` carries a short version fo
 2. **Billy and Leira (later session).** Leira's reaction and how the false death was staged are **deliberately left for later**. Both get revealed when Leira and Billy interact again. Billy **cannot contact Leira** until enough memory is regained, probably **level 3** (where subclasses are introduced). Still to decide before then: how Billy's divine spells keep working while he cannot reach her (assume yes, as in session 1), and what the whispered voice on his memory card is.
 3. **Devil's power grab, details.** Which of Kronnos's powers does it take (time, debt, oaths)? How much does it already hold? What does it do with them, and what is the danger if Kronnos stays imprisoned long (e.g. devil can rewrite contracts or time)? Does Ordec realise?
 4. **What survives 100 years.** Which organizations, places and legacies persist (Emily's syndicate, Cassian's guild, Thorgar's tribe, Leira's temples)? Design per PC, plus the world as it is now (map, politics, tech).
-5. **Devil's name and look.**
+5. **Ssethkorr's look and fight.** Chain Devil base (CR 8). Look idea: a gaunt ledger-clerk figure with chains for fingers that clink like coins. Add a Kronnos-power twist (e.g. time-slowing chains, one reaction rewind) and plan hunter servants (barbed devils, imps) for earlier levels.
 6. **Who wrote IT REMEMBERS** on the cell wall.
-7. **How memories return mechanically.** Time passing, but milestone leveling is session-based. Tie in-game time skips to levels, or keep milestone leveling and use time passage as flavor.
+7. **Memory event list.** Plan which storyline ends give a memory event, and what each one reveals and unlocks (one per PC, and a shared one).
 8. **Where Kronnos is held in Avernus** and how the party gets there.
 9. **Reveal plan:** where and when the names Keeper of Hours and Kronnos first appear.

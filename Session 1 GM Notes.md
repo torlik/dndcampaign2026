@@ -4,7 +4,7 @@ GM only. Rules: 2024 (5.5e). Full stat blocks, coordinates and tactics are in `S
 
 ## The secret truth (short version)
 
-The party is the fuel for a stolen god's prison. Kronnos, neutral god of time (older names: the Ledger-Keeper, the Keeper of Hours), is imprisoned in Avernus. Ordec Vail made a deal with him to save his wife, then dodged the price (accelerated aging) by making a second deal with a devil. The devil imprisoned Kronnos, gave Ordec part of his power, and gets the party's souls to feed on. The devil also siphons some of Kronnos's powers for itself (hidden angle).
+The party is the fuel for a stolen god's prison. Kronnos, neutral god of time (older names: the Ledger-Keeper, the Keeper of Hours), is imprisoned in Avernus. Ordec Vail made a deal with him to save his wife, then dodged the price (accelerated aging) by making a second deal with a devil. The devil imprisoned Kronnos, gave Ordec part of his power, and gets the party's souls to feed on. The devil, **Ssethkorr** (a Chain Devil, final boss around level 6 or 7), also siphons some of Kronnos's powers for itself (hidden angle).
 
 - **The party:** each was taken from a different tavern on a different night, drunk. They are held in a prison inside a time bubble. They do not age there. About **100 years** have passed outside.
 - **The memory spell:** time magic stolen from Kronnos. It wears off with time; the hooded one (Ordec or an agent) visits monthly to re-cast it. Remembering weakens the link between the souls and the devil, but never breaks it.
@@ -169,7 +169,6 @@ The closing image. They step out into the night with no idea where they are. End
 - [ ] Pick the closing image for the cave mouth.
 - [ ] Decide what happens if the party takes the altar hourglass: does the clock start? Suggested yes: hooded rider appears in session 2.
 - [ ] Confirm Ordec Vail as the name, or replace it.
-- [ ] Name and look of the devil (placeholder: the Broker).
 - [ ] Who wrote IT REMEMBERS: a PC on an earlier waking, Kronnos through dreams, or left open.
 - [ ] Where the prison sits in the world, and what lies outside the cave (note: a century has passed).
 - [ ] Plan the Kronnos reveal: where and when the names Keeper of Hours and Kronnos first appear.
