@@ -1,0 +1,113 @@
+SESSION 1 CHEAT SHEET (GM only): What the Cage Remembers
+Rules: 2024 (5.5e). Party: Cassian (Rogue 1), Emily (Sorcerer 1), Thorgar (Barbarian 1), Billy (Cleric 1). Grid: (col,row), 1 square = 5 ft.
+
+=====================================================================
+NEVER SAY
+=====================================================================
+- No durations: never "years" or "century". Use "a while", "some time now". Pip says "a few weeks, maybe".
+- Never say Kronnos or Keeper of Hours. Never name Ordec ("the hooded one", "he").
+- Never say the seal is a devil's mark. Do not explain the escape scratches, the roots or the stew.
+
+=====================================================================
+FLOW (about 4.5-5 h)
+=====================================================================
+1 Wake in room 1 (30 min) > 2 Break out, hall, side cells (45) > 3 Guard room (60) > 4 Detours: 7, 8, 6 (30-60) > 5 Chief's den (60) > 6 Cave mouth and flashback (30-40) > 7 Old camp, long rest (20-30).
+
+=====================================================================
+GOBLIN RULES (all goblins)
+=====================================================================
+- Orders: nobody dies. No critical hits. Open with shortbows, switch to melee on low-HP PCs.
+- A melee hit that would drop a PC to 0 HP leaves them at 1 HP, Unconscious until they finish a short rest. Ranged hits cannot knock out.
+- Rookies: the earlier guards died in the past escapes. New chieftain. They are stupid and make mistakes.
+- Surrender: only the two room 4 guards and Nizzik. Room 5 goblins never. Room 9 never (Boss flees at 5 HP or less).
+- Goblin Warrior: AC 15, HP 10, scimitar/shortbow +4, 5 dmg. Boss: AC 17, HP 21, Multiattack, Redirect Attack (reaction: swap a Small/Medium ally within 5 ft into the hit).
+- Alert: Billy and Emily can swap initiative with an ally (give Thorgar the best roll).
+
+=====================================================================
+ROOM 1: START (cols 1-6, rows 14-18). Door (7,16)
+=====================================================================
+Party has no gear, no tools. Four straw beds (the map shows three). Wall (1,15): old smooth marks plus fresh word "escape".
+Tavern fragments: each PC one faint memory, different tavern and night, same stranger. No face.
+Hinge (6,16): needs 2 successes, Sleight of Hand DC 12 with a tool. Stealth DC 10 (adv) per try, fail = guards investigate.
+Tool: bone shard under "escape" (Billy's passive 15 finds it; others Perception/Investigation DC 10), or bent nail in a bed (Investigation DC 12). Stall: after ~20 min a goblin slides in gruel with a bone.
+Gambit: play dead (Deception/Performance DC 10) = BOTH guards rush in (surprise round if ambushed).
+Levers (outside, east wall of hall): room 1 (10,16), room 2 (10,10), room 3 (10,5). Emily Mage Hand (30 ft): Stealth DC 10 (adv while guards argue), fail = they notice. Lever makes no noise.
+Billy understands Goblin (Eavesdrop: Perception DC 8). Bars: Athletics DC 20 (only a funny failure).
+Pressure: ~10 min a guard peeks in. 25+ min guards get louder (adv on Stealth).
+
+=====================================================================
+ROOM 4: HALL (cols 8-10, rows 2-19) and chest
+=====================================================================
+2 Goblin Warriors awake: (9,12) behind table, (10,13) on stool. Overheard: whose turn to feed "the meat"; optional "this shift's been in my family for generations".
+Gear chest (10,11), unlocked: everyone's own gear (Fang included). A PC gripping their weapon: "hands move first" flash.
+Surrender: first guard at 5 HP or less ("I am NOT a goblin"), the other when alone and bloodied. One rumor: guard room all asleep, chief to the east, key on the nail by room 5's north door.
+Torches (10,4), (10,15). Doors: east (11,12) to room 5, (11,18) to room 7, south (9,19) to room 8.
+Hall noise does NOT wake room 5.
+
+=====================================================================
+ROOM 2 (Pip) and ROOM 3 (skeleton)
+=====================================================================
+Pip (1,11), Commoner 1 HP, never moves, cheerful in a ghastly way. Gives: guard layout, larder, "they don't kill us", "a few weeks". Insight DC 10: fears "him" more than dying. Persuasion DC 12: chief is east, guard room all asleep. Medicine DC 12: not starved or wounded, worn like something very old. Healing Word buys 2 more questions.
+Freed: dies in their arms. Last words: "Get out of here before he returns!" Leave him: "Go. I'm used to it." If missed/left and the party enters room 7, he dies offscreen. Prop: scratch tally on his arm.
+Room 3: skeleton, sign "RESTING. DO NOT FEED." (Billy reads). Investigation DC 10 very old bones, Medicine DC 12 neglect not violence. Nothing on it.
+
+=====================================================================
+ROOM 5: GUARD ROOM (cols 12-19, rows 9-15)
+=====================================================================
+4 Warriors asleep: (13,9), (19,9), (13,15), (19,14). Table (15-17,11-12), rack (19,10-11) with 3 scimitars, barrels (18-19,15).
+Loud action INSIDE room 5 wakes everyone there. Quiet action: Stealth DC 10 (adv), fail wakes the nearest. Melee vs sleeper within 5 ft = auto crit; ranged = advantage. A non-killing hit is loud.
+If woken: they try to knock out. Last goblin alive grabs the key and runs to room 6 (opening door costs an action), not to the chief.
+Key on nail (15,9): Perception DC 10. Or thieves' tools DC 12 on door (15,8).
+Rules sheet (Goblin): "1. NO KILLING. 2. NO TALKING ABOUT BEFORE. 3. NO KILLING (SERIOUS)." Purse 12 sp + 8 gp.
+
+=====================================================================
+ROOM 6: NIZZIK (cols 12-19, rows 3-7). Locked door (15,8)
+=====================================================================
+Goblin Warrior, HP 7, Fire Bolt, Minor Illusion, Healing Word, Death Ward. Hides behind altar (16,4). Circle radius 2 at (16,5), totems at corners.
+Persuasion DC 12 calms him. Insight DC 10: terrified of someone else. Arcana DC 12: abjuration ward on him.
+If he fights: Fire Bolt only at Thorgar or Billy. At 3 HP or less he runs to room 9 with the hourglass (room 9 starts alert, he joins).
+Death Ward: first killing blow leaves him at 1 HP, ward ends, he surrenders. A second killing blow kills him.
+After mercy: Persuasion or Intimidation DC 15 gets the hourglass power. That is ALL the information he gives.
+HOURGLASS (altar): dark glass and old brass. Everyone's vision swims, a word on the tip of the tongue (memory flash). Action to turn: one creature within 60 ft returns to its position, HP, conditions and ALL resources from the start of the previous round. Once per long rest (stew is not one). Revives only conscious-to-dead within one round. Nizzik may use it once in total (room 6 or room 9). If the party takes it, the hooded one notices at the next visit (session 2).
+Log handout: "Prisoners: still alive. Asked nothing. Said nothing. Good."
+
+=====================================================================
+ROOMS 7 AND 8
+=====================================================================
+Room 7 (cols 12-19, rows 17-21): no goblins. 25 gp (Investigation DC 10), 50 ft rope in a barrel, wine jug.
+STEW (cauldron (14,19), 4 bowls): each PC who eats a bowl gets the benefits of a long rest ONCE. Smells awful. Nature/Survival/Medicine DC 10 only tells them what it does. Not a Long Rest for timing, no hourglass refresh. Pip too far gone.
+Room 8 (cols 3-10, rows 20-22): knee-deep water (difficult terrain), plank walkway. Grate (3,21): bolted outside, roots too thick (Survival/Nature DC 12: far too thick for a few weeks, no number). Cassian crawls the 30 ft pipe (DC 8): forest, fireflies, stars; cannot open or pass. Warm air, crickets, resin.
+
+=====================================================================
+ROOM 9: CHIEF'S DEN (cols 23-32, rows 7-17)
+=====================================================================
+Boss (32,9) at the exit passage, Warriors (26,12), (28,14). Nizzik joins if he fled. Entry: one-square corridor row 12, cols 20-22.
+Pillars (25,9), (29,12), (27,15), (24,16): half cover (total for Cassian). Brazier (27,11): shove = DC 11 Dex save, 1d4 fire. Throne (31,8-9).
+NO social check, the Boss never releases them ("Back in your cell, no harm"). No surrender. Boss at 5 HP or less flees into room 10 (his bled-out body ends up at the old camp if uncaught).
+Loot (31-32,16): 40 gp, 2 potions of Healing (2d4+2), wax seal with contract glyph (Religion/Arcana DC 12: no temple they know).
+Weak party: drop one Warrior.
+
+=====================================================================
+ROOM 10 AND FLASHBACK
+=====================================================================
+Cave floor cols 35-38, rows 5-12, forest at col 39. Summer night, crickets, fireflies, resin and cut grass.
+First CONSCIOUS PC across the threshold: read the exit flashback from "Session 1 Read Aloud.txt", then hand out the printed cards. Memory returning = level 2 (all four, average HP, no full heal).
+Level 2: Cassian Cunning Action | Emily Font of Magic + Metamagic (Twinned Spell) | Thorgar Danger Sense + Reckless Attack | Billy Channel Divinity (Divine Spark, necrotic).
+Nothing hunts them tonight.
+
+=====================================================================
+OLD CAMP (quarter mile away, faint trail)
+=====================================================================
+Collapsed lean-to, fire ring with a young tree grown through it (trunk thigh-thick), flat cache stone scratched "escape" (same hand as the cell wall).
+Cache (flavor only): 2 shortswords, longsword, 4 daggers, hand axe, rotted bedrolls. Billy's journal page (his handwriting): "Kijutottunk. Nem tudom mióta lehettünk bent. Megpihenünk és pirkadatkor tovább indulunk."
+Boss's corpse if he escaped uncaught. Each PC may notice one small detail that is theirs (knots, sword grip).
+Safe long rest. Closing image: the party at the camp they built, fire lit, old tree overhead. End there, no decision.
+
+=====================================================================
+SECRETS (do not reveal)
+=====================================================================
+- Escape history: 1st escape succeeded (camp), they were found asleep and retaken. 2nd escape (the flashback): hooded Ordec waited at the cave mouth. Tonight is the 3rd, much faster, so he is not ready.
+- Hooded one: monthly, smells of ink and cold, no face. Seal on the loot = the devil's mark.
+- Billy can pray but the siphon drains his power; he cannot reach Leira until his memory returns (probably level 3).
+- Level 3 after session 2. Milestone leveling.
+- Print: player map (printed), GM map on screen, memory card sheet (cards plus flashback beats).
