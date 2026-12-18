@@ -272,7 +272,6 @@ RULINGS
 - No surrender here. Only room 4 guards and Nizzik surrender.
 - Boss at 5 HP or less flees through the passage into room 10 (chase scene).
 - Redirect Attack: he shoves a goblin forward.
-- The slip, mid-fight (a goblin falls or the Boss reaches half HP): "If you lot ever remember--" and a goblin shushes him. One PC hears "sleep now".
 
 WHAT THE PARTY CAN DO
 - Fight at the pillars (half cover; total cover for Cassian).

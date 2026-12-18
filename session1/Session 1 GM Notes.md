@@ -24,7 +24,7 @@ About 4.5 to 5 hours of scenes, from waking in a cell, through the cave mouth, t
 | 2. Break out, hall and side cells | 1, 4, 2, 3 | 45 min | The "please don't die" gambit, their gear in the hall chest, the dying prisoner's warning, first comedy |
 | 3. Guard room | 5 | 60 min | The key, the goblins' rules sheet |
 | 4. Detours | 7, 8, 6 | 30 to 60 min | Nizzik the shaman, the altar hourglass |
-| 5. Chief's den | 9 | 60 min | Boss encounter, the slip, the seal on the loot |
+| 5. Chief's den | 9 | 60 min | Boss encounter, the seal on the loot |
 | 6. Cave mouth | 10 | 30 to 40 min | First night outside, exit flashback, level 2 |
 | 7. Old camp | n/a | 20 to 30 min | Gear, the twist (it is their camp), long rest, closing image |
 
@@ -94,7 +94,6 @@ One per player, spread across rooms.
 - Room 1: the tavern fragments (spilled ale, tallow smoke, a stranger's laugh, no face), each in a different place.
 - Room 4, at the gear chest: a character's hands move before they decide to.
 - Room 6, at the altar hourglass: vision swims, and a word sits on the tip of the tongue.
-- Room 9, at the boss's slip: one player hears a voice say "sleep now."
 
 ## Encounters (2024 rules)
 
@@ -113,7 +112,6 @@ Tactics and comic beats:
 - Goblins are dangerous in numbers and ridiculous one by one. They try to knock the party out, not kill them (orders: nobody dies). They argue over loot mid-fight. The Boss flees when beaten, and only the room 4 guards (and Nizzik) surrender, badly.
 - The Goblin Boss can swap a nearby goblin into the way of a hit. Play it as a boss shoving a minion forward.
 - The chief is out of his depth with "special" prisoners. He will never release them and no social check changes that, but his own goblins keep undermining him.
-- During the fight, the boss blurts: "If you lot ever remember--" and a goblin shushes him. Let it land, then move on.
 
 ## Nizzik the shaman (room 6)
 
@@ -132,14 +130,13 @@ Nizzik is the one goblin who understands that this job is above his pay grade, a
 
 ## Mystery threads and the century twist
 
-Session 1 plants six seeds and answers none of them.
+Session 1 plants five seeds and answers none of them.
 
 | Seed | Where | What the players get | What stays hidden |
 |---|---|---|---|
 | "escape" | Room 1, pin a | A single word scratched into the wall, in a hand that may be one of theirs | That the party wrote it themselves and forgot (a later memory event), and that the Ledger-Keeper is Kronnos, a god of time |
 | The faint tavern memory | Room 1, memory cards | Each PC half-remembers a tavern night: a hearth, a fiddler, a round of drinks, a stranger's laugh, no face | Same stranger (Ordec), different taverns, different nights; what the drinks did |
 | The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it is an artifact of Kronnos that rewinds one round of time |
-| The boss's slip | Room 9 | "If you lot ever remember--" | Why remembering matters |
 | The seal on the loot | Room 9, pin g | A wax seal with a contract glyph that matches no church | That it is the devil's mark |
 | "Do they dream?" | Room 6, Nizzik | The hooded one's one recurring question | Whether a god or a devil is whispering in their dreams |
 

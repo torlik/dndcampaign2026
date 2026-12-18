@@ -117,7 +117,6 @@ Room 8 (cols 3-10, rows 20-22): knee-deep water (cols 3-8) = difficult terrain, 
 - Boss stays near the passage, uses Redirect on any hit against him (once per round with reaction).
 - A goblin argues over loot mid-fight; spend the beat for comedy.
 - At 5 HP or less the Boss flees through the passage into room 10 (he does not surrender): the party gets the chase scene.
-**The slip.** Mid-fight (when a goblin falls or Boss reaches half HP): "If you lot ever remember--" and a goblin shushes him. Memory flash: one PC hears a voice say "sleep now". Pick the player whose memory card is best aligned (see the memory card notes in `Session 1 GM Notes.md`).
 **Loot heap.** 40 gp in mixed coin, 2 potions of Healing (2d4+2), a wax seal with a contract glyph that matches no church (Religion DC 12 or Arcana DC 12: not any temple they know; **a devil's mark**, do not say so). Nothing magical beyond the potions. No rope (it is in room 7).
 **Adjust.** Weak party? Drop a Warrior.
 
