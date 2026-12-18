@@ -37,10 +37,10 @@ Use Goblin Warrior stats, HP 7. Replace Shortbow with **Fire Bolt** (+4, 120 ft,
 > Goblin Warrior and Boss checked against the 2024 Monster Manual (pp. 142-143). Option: swap a Warrior for a Goblin Minion (CR 1/8, AC 12, HP 7, dagger +4 1d4+2) to soften fights.
 
 ### Dying prisoner (room 2)
-Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cannot fight or walk far. Name TBD (placeholder **Pip Thistledown**). Cracked voice, cheerful in a ghastly way, insists it has been "a few weeks, maybe".
+Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cannot fight or walk far. Name: **Pip**. Cracked voice, cheerful in a ghastly way, insists it has been "a few weeks, maybe".
 - **If left alone:** he lingers, and the party can talk to him for a short while (guard routines, the larder, "a few weeks").
 - **If freed** (chains off, door opened, or healed and carried): he dies within a minute, in the party's arms.
-- **Dying words:** "Get out of here before he returns!" Say nothing more. Who "he" is stays open (the hooded one, the devil, a guard: let the players guess). No durations, never Kronnos.
+- **Dying words:** "Get out of here before he returns!" Say nothing more. "He" is Ordec himself (GM knows; players only hear "he"). No durations, never Kronnos.
 - Leaves a small prop on the body: a worn tally of scratches on his forearm or a bent nail, far too many to count quickly.
 
 ## Encounter 1 — Hall guards (room 4) · Low
@@ -106,11 +106,16 @@ Room 8 (cols 3-10, rows 20-22): knee-deep water = difficult terrain, plank walkw
 
 ## Encounter 6 — Cave mouth (room 10) · Closing scene
 
-No combat. Cave mouth at cols 35-39, rows 5-12, night sky beyond. The party steps out. Long quiet beat, then the closing image. Pick one (GM decides before play):
-1. Smoke on the horizon from a village; first human contact next session.
-2. The altar hourglass (if taken) does something faint and unsettling as the sun rises (sand runs upward, or hum).
-3. A rider on the horizon with a symbol that makes one PC's stomach turn (suggest Emily: the syndicate; or Billy: the seaside noble).
-End on the image, not a decision. Then level-up and memory cards.
+No combat. Cave mouth at cols 35-39, rows 5-12. Outside is a **forest in summer**, warm night, crickets, fireflies, the smell of resin and cut grass after cold stone.
+
+**Exit flashback.** They have escaped before, by this exact route. When the first PC crosses the threshold, read the shared flashback (`Session 1 Read Aloud.txt`). First they relive the battle with the goblins, one beat per PC showing the old skill that returns (the level 2 feature). Then they run out of the cave mouth into the same forest, where a hooded stranger waits among the trees, raises a hand, speaks a weird spell, and then blackness. The face stays hidden (Ordec; do not name him). Then hand out the four memory cards as private detail. The recovered memory is the level-up, and each card pays off as a level 2 feature: Cassian, Cunning Action; Emily, Font of Magic and Metamagic (Twinned Spell); Thorgar, Danger Sense and Reckless Attack; Billy, Channel Divinity (Divine Spark, necrotic). Players read their card while they level up. Do not explain the memories.
+
+Then a long quiet beat and the closing image. Pick one (GM decides before play):
+1. Smoke through the trees from a village or camp; first human contact next session.
+2. The altar hourglass (if taken) does something faint and unsettling as dawn comes (sand runs upward, or a hum).
+3. A rider on a distant ridge with a symbol that makes one PC's stomach turn (suggest Emily: the syndicate; or Billy: the seaside noble).
+4. Physical wrongness: a trail or milestone swallowed by trees far too old and wide for the few weeks they believe have passed.
+End on the image, not a decision.
 
 ## Leveling
 
@@ -120,9 +125,7 @@ Milestone leveling, no XP awarded. Party reaches level 2 at the cave mouth. Enco
 
 - [ ] Print GM map; print player map for the table (or share screen).
 - [ ] Print 4 memory cards (`Session 1 Memory Cards.txt`, Hungarian).
-- [ ] Name the dying prisoner (placeholder: Pip Thistledown).
 - [ ] Pick the closing image.
 - [ ] Decide: does the clock start if the altar hourglass is taken? Suggested yes: hooded rider appears in session 2.
-- [ ] Confirm Ordec Vail as name.
 - [ ] Keep Kronnos / Keeper of Hours unspoken.
 - [ ] Never state a duration of imprisonment. "A while", "some time now".

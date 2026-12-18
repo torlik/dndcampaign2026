@@ -10,7 +10,7 @@ The party is the fuel for a stolen god's prison. Kronnos, neutral god of time (o
 - **The memory spell:** time magic stolen from Kronnos. It wears off with time; the hooded one (Ordec or an agent) visits monthly to re-cast it. Remembering weakens the link between the souls and the devil, but never breaks it.
 - **The pact:** the devil needs the souls' bodies alive. If **all** the souls die, the pact breaks and Kronnos is freed. A single death changes nothing.
 - **The goblins:** hired muscle with three orders: don't kill the prisoners (bodies must stay alive), don't talk about "before" (memory must stay suppressed), keep them weak. They do not know why. A hooded contact pays them monthly.
-- **Ordec** and **the devil** do not appear in session 1.
+- **Ordec** and **the devil** do not appear in session 1, except Ordec as a hooded, faceless figure in the exit flashback.
 
 **What the players believe:** they remember their names and origins, plus one faint, partial memory of a tavern night. They think weeks or months are missing. The truth is a century, and that stays hidden for now.
 
@@ -67,13 +67,13 @@ Each room has one job: give the players something to try, something to find, or 
 ### Room 1, Cell A: waking up
 - Read the opening from `Session 1 Read Aloud.txt` (Hungarian).
 - Hand each player their private tavern fragment from the same file and let them decide what to do with it (share, keep secret, compare). Different taverns, different nights, same stranger, a round of drinks, a laugh, no face.
-- The scratched wall (pin a) holds old marks worn smooth at shoulder height, as if something leaned there for a very long time. One fresher scratch is a single word: **escape**.
+- The scratched wall (pin a) holds old marks worn smooth at shoulder height, as if something leaned there for a very long time. One fresher scratch is a single word: **escape**. The party scratched it on an earlier waking and none of them remember doing it; do not say so in session 1.
 - First memory flash comes as comparing notes. Each player may recall one faint fragment of a tavern (a hearth, a fiddler, a round of drinks, a laugh), but **each in a different tavern, on a different night**. Nobody recalls the face of the stranger who bought the round. The match in shape (same stranger, same drinks) is the first clue they were taken the same way.
 - Ways out: work the rusted hinge loose (pin b, DC 12, with a scrap of bone or a bent nail), or the "please don't die" gambit. The goblins have orders that nobody dies, so a PC playing dead (Deception DC 10) makes the guard panic and open the cell to check.
 
 ### Rooms 4, 2, 3: hall and side cells
 - Two goblins argue over whose turn it is to feed "the meat", and they are not careful about who is listening. Optional clue: one mutters that this shift has been in his family for generations (literally true).
-- Cell B: a dying prisoner, wasted and cheerful in a ghastly way, who insists it has been "a few weeks" and is unreliable about time. He knows the guard routines and the larder, and cannot walk far. If the party frees him he dies in their arms, urging them: "Get out of here before he returns!" (details in `Session 1 Encounters.md`). Leaving him costs nothing mechanically.
+- Cell B: a dying prisoner, wasted and cheerful in a ghastly way, who insists it has been "a few weeks" and is unreliable about time. He knows the guard routines and the larder, and cannot walk far. His name is **Pip**. If the party frees him he dies in their arms, urging them: "Get out of here before he returns!" The "he" is Ordec (details in `Session 1 Encounters.md`). Leaving him costs nothing mechanically.
 - Cell C: a skeleton, and a sign on the bars reading "RESTING. DO NOT FEED." The goblins have checked three times.
 
 ### Room 5, Guard room
@@ -133,7 +133,7 @@ Session 1 plants six seeds and answers none of them.
 
 | Seed | Where | What the players get | What stays hidden |
 |---|---|---|---|
-| "escape" | Room 1, pin a | A single word scratched into the wall, in a hand that may be one of theirs | Who wrote it (left open), and that the Ledger-Keeper is Kronnos, a god of time |
+| "escape" | Room 1, pin a | A single word scratched into the wall, in a hand that may be one of theirs | That the party wrote it themselves and forgot (a later memory event), and that the Ledger-Keeper is Kronnos, a god of time |
 | The faint tavern memory | Room 1, memory cards | Each PC half-remembers a tavern night: a hearth, a fiddler, a round of drinks, a stranger's laugh, no face | Same stranger (Ordec), different taverns, different nights; what the drinks did |
 | The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it channels stolen time magic and powers the memory spell |
 | The boss's slip | Room 9 | "If you lot ever remember--" | Why remembering matters |
@@ -150,10 +150,17 @@ Protecting the century twist:
 
 The session ends at the cave mouth with everyone reaching level 2, so the players can level up between sessions.
 
-The closing image. They step out into the night with no idea where they are. End on one of these, not on a decision:
-- Smoke on the horizon from a village, with first human contact waiting.
-- The altar hourglass, if they took it, doing something faint and unsettling as the sun rises.
-- A rider passing in the distance, wearing a symbol that makes one PC's stomach turn.
+**Outside.** The prison sits in a forest. It is summer, a warm night, with crickets and fireflies. The party steps out with no idea where they are.
+
+**Exit flashback.** The party has escaped before, by this exact route. As the first PC crosses the threshold, read the shared flashback (`Session 1 Read Aloud.txt`). It runs in two parts: first they relive the earlier battle with the goblins, one beat per PC showing the old skill that returns (the level 2 feature); then they run out the same cave mouth into the same forest, where a hooded stranger waits among the trees, raises a hand, speaks a weird spell, and then blackness. Hidden face; he is Ordec, but do not name him. It explains the scratched "escape" and Pip's warning ("before he returns"), and shows that leaving is not the same as being free. Then hand out the memory cards as private detail. The memory returning is the level-up: each card pays off as a level 2 feature (below).
+
+After the flashback the players know a hooded figure caught them last time, so expect them to run or watch the trees. Let them: nobody is waiting tonight (Ordec does not know yet).
+
+The closing image. After the cards, end on one of these, not on a decision:
+- Smoke through the trees from a village or camp, with first human contact waiting.
+- The altar hourglass, if they took it, doing something faint and unsettling as dawn comes.
+- A rider on a distant ridge, wearing a symbol that makes one PC's stomach turn.
+- Physical wrongness: a trail or milestone swallowed by trees far too old for the few weeks they believe have passed.
 
 **Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from the moments before the abduction or just after it, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. GM notes (English):
 
@@ -163,6 +170,15 @@ The closing image. They step out into the night with no idea where they are. End
 | Emily | The stranger knows her name. Her wild fire flares but the sparks hang in the air like frozen stars. "Beautiful. Exactly what I was looking for." | What stopped her fire, and what does the stranger want from her magic? |
 | Thorgar | Rage will not come, legs will not obey. The stranger kneels: "Is anyone waiting for you?" A wolf howls far off. Someone strips the Fang from his neck. | Why was he chosen, and who now holds the Fang? |
 | Billy | The stranger drinks to his health, the old trick turned on him. Billy prays and nothing answers, Leira's voice silent. A coin spins and never lands. "I heard you were special, reverend." | Why is Leira silent, and how did the stranger know him? |
+
+Level 2 tie (2024 features). The battle flashback is old knowledge returning, which is why the feature wakes up:
+
+| Player | Level 2 feature | Battle flashback beat |
+|---|---|---|
+| Cassian | Cunning Action | Slips past a goblin and vanishes into a pillar's shadow |
+| Emily | Font of Magic, Metamagic (Twinned Spell) | One flame splits mid-air and hits two goblins |
+| Thorgar | Danger Sense, Reckless Attack | Senses danger first, throws himself in recklessly |
+| Billy | Channel Divinity (Divine Spark, necrotic) | Dark, cold energy leaves his palm and withers a goblin; no voice answers |
 
 Notes:
 - Write one more small flash per session (a smell, a name, a reflex) to keep the mystery dripping.
@@ -179,11 +195,7 @@ Notes:
 ## Open questions and prep
 
 - [ ] Proofread the Hungarian opening (draft).
-- [ ] Name the dying prisoner in Cell B (placeholder: Pip Thistledown).
 - [ ] Pick the closing image for the cave mouth.
 - [ ] Decide what happens if the party takes the altar hourglass: does the clock start? Suggested yes: hooded rider appears in session 2.
-- [ ] Confirm Ordec Vail as the name, or replace it.
-- [ ] Who scratched "escape": a PC on an earlier waking, someone before them, or left open.
-- [ ] Where the prison sits in the world, and what lies outside the cave (note: a century has passed).
-- [ ] Plan the Kronnos reveal: where and when the names Keeper of Hours and Kronnos first appear.
+- [ ] Which region the forest is in, and what stands in it now (a century has passed).
 - [ ] Print GM map and player map (or share screen).

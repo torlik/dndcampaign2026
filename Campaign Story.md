@@ -6,7 +6,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 
 ### Cast
 - **Kronnos** (true name, never spoken before the reveal): neutral god of time. Older names: the Ledger-Keeper, the Keeper of Hours. Currently imprisoned somewhere in Avernus (or similar). He is the true victim of this story and will be grateful to the party when freed.
-- **Ordec Vail** (working name): mortal, looks 30. Does not age. His wife does not age either.
+- **Ordec Vail**: mortal, looks 30. Does not age. His wife does not age either.
 - **The devil: Ssethkorr** (a **Chain Devil**, CR 8, the party's boss fight around level 6 or 7; "the Broker" is a title other fiends may use): feeds on the party's souls. Hidden angle: it also siphons some of **Kronnos's powers** for itself, not just souls. Ordec thinks he is getting a fair deal; the devil is quietly growing stronger on a god's stolen power.
 - **The hooded one**: monthly visitor to the prison. Smells of ink and cold, no face. Ordec himself or his agent. Re-casts the memory spell.
 
@@ -38,6 +38,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 - Missing: the kidnapping, and the whole time in the prison.
 
 ### Outside time
+- The prison sits in a **forest**, in **summer**. Which region, and what stands there now, is still open.
 - **About 100 years** have passed in the world while the party sat in the time bubble. Nothing they remember exists as they knew it: people they knew are dead, places are changed or gone.
 - Some organizations, cults, guilds or families may still survive after a century (the syndicate, the thieves' guild, a temple of Leira). Decide per hook; survivors are changed and older.
 - The players still believe weeks or months. Never say a duration in session 1. The 100-year reveal is a later beat.
@@ -51,7 +52,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 
 ### How memories return
 - **Memory events = level-ups.** Memories return usually at the **end of a session**, or at the **end of a storyline** the GM builds. Each return is a level-up: the players remember past experiences and regain powers.
-- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2.
+- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2. The shared memory is an **earlier escape** by the same route, ending when a hooded stranger (Ordec) raised a hand, cast a weird spell, and everything went black. The party was recaptured and the memory spell re-cast. Individual memory cards add private detail.
 - Each return also weakens the soul link slightly (it never breaks fully) and may shrink soul-glow.
 - Between events, small unexplained flashes (a smell, a name, a reflex) keep the mystery going.
 - Link to Billy: he cannot contact Leira until enough memory is back (probably level 3).
@@ -80,7 +81,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 3. **Devil's power grab, details.** Which of Kronnos's powers does it take (time, debt, oaths)? How much does it already hold? What does it do with them, and what is the danger if Kronnos stays imprisoned long (e.g. devil can rewrite contracts or time)? Does Ordec realise?
 4. **What survives 100 years.** Which organizations, places and legacies persist (Emily's syndicate, Cassian's guild, Thorgar's tribe, Leira's temples)? Design per PC, plus the world as it is now (map, politics, tech).
 5. **Ssethkorr's look and fight.** Chain Devil base (CR 8). Look idea: a gaunt ledger-clerk figure with chains for fingers that clink like coins. Add a Kronnos-power twist (e.g. time-slowing chains, one reaction rewind) and plan hunter servants (barbed devils, imps) for earlier levels.
-6. **Who scratched "escape"** on the cell wall (left open; a PC on an earlier waking, someone before them, or no one).
+6. **Who scratched "escape"**: decided, the party did on an earlier waking and forgot. Still to plan: which memory event reveals it.
 7. **Memory event list.** Plan which storyline ends give a memory event, and what each one reveals and unlocks (one per PC, and a shared one).
 8. **Where Kronnos is held in Avernus** and how the party gets there.
-9. **Reveal plan:** where and when the names Keeper of Hours and Kronnos first appear.
+9. **Reveal plan:** the names Keeper of Hours and Kronnos first appear around **session 5 to 6**. Still to plan: where and how.
