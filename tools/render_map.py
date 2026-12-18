@@ -17,7 +17,7 @@ WOOD = (122, 84, 48)
 WOOD_D = (74, 48, 26)
 WOOD_L = (160, 116, 70)
 STEEL = (170, 176, 184)
-FURN = set('TbhBKcosrPFCSAtH$RpG*x')
+FURN = set('TbhBKcosrPFCSAtH$RpG*xl')
 MERGE = set('TbhBKcRpSH$')
 
 
@@ -375,6 +375,16 @@ def f_planks(d, b, rng, sh):
             d.ellipse([x - 2, y - 2, x + 2, y + 2], fill=(40, 30, 20))
 
 
+def f_lever(d, b, rng, sh):
+    x0, y0, x1, y1 = b
+    if sh:
+        return
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    d.rectangle([x1 - 22, cy - 22, x1 - 4, cy + 22], fill=(60, 60, 66), outline=(20, 20, 24), width=3)
+    d.line([x1 - 13, cy + 14, cx - 14, cy - 18], fill=(150, 154, 160), width=7)
+    d.ellipse([cx - 22, cy - 26, cx - 6, cy - 10], fill=(170, 40, 34), outline=(20, 20, 24), width=2)
+
+
 def f_grate(d, b, rng, sh):
     x0, y0, x1, y1 = b
     if sh:
@@ -389,7 +399,7 @@ def f_grate(d, b, rng, sh):
 
 DRAW = {'T': f_table, 'b': f_bench, 'h': f_shelf, 'B': f_straw, 'K': f_bunk, 'c': f_crate, 'o': f_barrel,
         's': f_stool, 'x': f_crate, 'r': f_rat, 'P': f_pillar, 'F': f_fire, 'C': f_cauldron, 'S': f_skeleton, 'A': f_altar,
-        't': f_totem, 'H': f_throne, '$': f_loot, 'R': f_rack, 'p': f_planks, 'G': f_grate}
+        't': f_totem, 'H': f_throne, '$': f_loot, 'R': f_rack, 'p': f_planks, 'G': f_grate, 'l': f_lever}
 
 
 def glow(layer, x, y, rad, color, strength=1.0):
@@ -640,7 +650,7 @@ def render(path, player):
         fr, fb = font(38, True), font(34, True)
         PROP = {'T': 'table', 'b': 'bench', 'h': 'shelf', 'B': 'bed', 'K': 'bunk', 'c': 'crate', 'o': 'barrel', 's': 'stool',
                 'r': 'rat', 'P': 'pillar', 'F': 'firepit', 'C': 'cauldron', 'S': 'skeleton', 'A': 'altar', 't': 'totem',
-                'H': 'throne', 'x': 'gear chest', '$': 'loot', 'R': 'rack', 'p': 'planks', 'G': 'grate'}
+                'H': 'throne', 'x': 'gear chest', '$': 'loot', 'R': 'rack', 'p': 'planks', 'G': 'grate', 'l': 'lever'}
         fp = font(26, True)
         for cp in comps:
             if cp[0] in PROP:
@@ -672,7 +682,7 @@ def render(path, player):
         d.text((32, y + half * 32 + 12), 'Pins: ' + '   '.join(f"{p[0]} {p[2]}" for p in pins[:4]), font=font(22), fill=(200, 120, 110))
         d.text((32, y + half * 32 + 44), '         ' + '   '.join(f"{p[0]} {p[2]}" for p in pins[4:]), font=font(22), fill=(200, 120, 110))
         if sec.get('tokens'):
-            d.text((32, y + half * 32 + 80), 'Enemy start positions (4 PCs): G goblin warrior, Gz asleep, Gd drunk, B Goblin Boss, N Nizzik, Pip dying prisoner (lies on the bed, never moves). 5 PCs: add 1 warrior in rooms 4, 5 and 9.', font=font(22), fill=(150, 190, 120))
+            d.text((32, y + half * 32 + 80), 'Enemy start positions: G goblin warrior, Gz asleep, B Goblin Boss, N Nizzik, Pip dying prisoner (lies on the bed, never moves).', font=font(22), fill=(150, 190, 120))
     if player:
         img = img.crop((0, 0, WIDTH, HEIGHT - BOT + 30)); HEIGHT = img.size[1]
     final = img.convert('RGB').resize((WIDTH * OUT_S // U, HEIGHT * OUT_S // U), Image.LANCZOS)

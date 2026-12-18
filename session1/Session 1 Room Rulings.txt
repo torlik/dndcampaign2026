@@ -1,0 +1,314 @@
+SESSION 1: ROOM-BY-ROOM RULINGS (GM only)
+Room by room: what the party can and can't do. Rulings are the GM's decisions.
+
+=====================================================================
+ROOM 1
+=====================================================================
+Layout: cols 1-6, rows 14-18. Barred door at (7,16), east wall. Party starts at (3-5,16).
+Scratched wall (pin a) at (1,15). Rusted hinge (pin b) at (6,16). Bucket at (6,14).
+
+PARTY STATE
+- Common clothes only. All gear is in the hall chest at (10,11).
+- No thieves' tools, no weapons, no cloak.
+- Memory: names, origins, one faint tavern fragment each.
+
+GUARDS (RULING)
+- Two goblin guards in the hall, BOTH awake, talking loudly.
+- They speak Goblin. Only Billy understands the words; the others catch tone and laughter.
+- Eavesdropping (Billy): the goblins can't kill the prisoners.
+
+WHAT THE PARTY CAN DO
+- Search the cell and find a tool for the hinge (see HINT).
+- Eavesdrop on the guards.
+- Compare tavern fragments (role-play).
+- Work the hinge loose.
+- "Please don't die" gambit.
+- Distract the guards if they come up with a good idea.
+- Cassian can peek through the bars at angles (Small), but cannot squeeze through.
+
+WHAT THE PARTY CAN'T DO
+- Bend or break the bars (only a funny failure).
+- Magic out (nothing useful at level 1).
+- Pick the lock (no tools; not a lock puzzle).
+- Learn how long they have been held. Keep durations vague.
+
+DCs
+| Action                            | Check                              | DC   |
+|-----------------------------------|------------------------------------|------|
+| Spot the bone shard               | Perception or Investigation        | 10   |
+| Search the beds for a bent nail   | Investigation                      | 12   |
+| Hear the guards through the door  | Perception                         | 8    |
+| Understand the guards             | Billy only (Goblin)                | auto |
+| Work the hinge                    | Sleight of Hand, improvised tool   | 12   |
+| Muffle hinge noise                | Stealth, advantage (loud guards)   | 10   |
+| "Please don't die" gambit         | Deception or Performance (Emily)   | 10   |
+| Bend the bars                     | Athletics (Thorgar)                | 20   |
+
+HINGE
+- Needs 2 successes. A failure only wastes time; it never jams.
+- Roll Stealth per attempt (advantage, guards are loud). On a fail, the guards walk over to investigate.
+- Only two goblin warriors: manageable for four level 1 characters.
+
+HINT (TOOL FOR THE HINGE)
+- Main: bone shard wedged in a crack at the foot of the scratched wall, under "escape". The earlier selves left it. Billy's passive Perception 15 finds it automatically if he examines the wall.
+- Backup 1: bent nail in a bed frame (Investigation DC 12).
+- Backup 2 (stall breaker): feeding time. A goblin slides in a bowl of thin gruel scraps with a bone in it (no healing or rest effect; the real prisoners' stew is in room 7). Use if stuck about 20 real minutes.
+
+DISTRACTIONS (advantage on the Stealth roll)
+- Billy shouts in Goblin.
+- Emily's Prestidigitation or Mage Hand makes noise.
+- Minor Illusion sound, if straw counts as the fleece component.
+- Throw the bucket.
+- Anything clever from the players.
+
+GAMBIT RESULT
+- BOTH guards rush in.
+- If the party sets up an ambush, they get a surprise round.
+
+TIMELINE (in-game, with real-time nudges)
+- 0-10 min: wake, fragments, search, eavesdrop. No pressure.
+- ~10 min: one guard peeks in and counts bodies. Risky if the party lurks at the door.
+- ~20 min: feeding time (thin gruel bowl with a bone, no effect). Also a chance for the gambit, since the goblin is at the door.
+- 25+ min: guards get bored and argue louder. Party gets advantage on Stealth.
+
+CELL LEVERS (RULING, SECOND ESCAPE ROUTE)
+- Every cell opens from outside. One lever per cell on the hall's opposite (east) wall, level with each cell door.
+- Positions (on the map): lever for room 1 at (10,16), room 2 at (10,10), room 3 at (10,5).
+- Emily can pull the lever with Mage Hand (range 30 ft, cantrip, works from turn one). From room 1 the lever is 15-20 ft away in a straight line through the bars.
+- The party sees the levers by looking through the bars (Perception DC 8, or free if they look).
+- Mage Hand is a visible spectral hand, and the guards sit in the hall. Needs a distraction, or the guards turn away, or the hand stays low and still (Stealth DC 10, advantage while guards argue; fail = they notice and investigate).
+- The lever itself makes no noise that draws the guards. Only the visible hand is a risk.
+- Once the door is open, the party still has to get past the two guards to reach the chest at (10,11).
+
+=====================================================================
+ROOM 2 (Pip)
+=====================================================================
+Layout: cols 1-6, rows 8-12. Barred door at (7,10), opens onto the hall. Pip at (1,11) on the straw bed. Lever for this cell at (10,10) in the hall.
+Gear chest at (10,11) is 3 squares from the door.
+
+DOOR (RULING)
+- Opens from the outside with the hall lever (see CELL LEVERS). From inside, same options as room 1 (hinge or gambit).
+
+PIP (summary; stat block in Session 1 Encounters.md)
+- Commoner, 1 HP, wasting away. Does not move. Cheerful in a ghastly way.
+- Insists it has been "a few weeks, maybe". Has lost count. Never gives a number.
+- Knows guard routines and the larder.
+- Prop: a tally of scratches on his forearm, too many to count quickly.
+
+HEARING HIM FROM ROOM 1
+- Only coughing. Nothing intelligible.
+
+WHAT THE PARTY CAN DO
+- Talk to him (Billy: Common and Goblin). He gives: guard layout, the larder, "they don't kill us", "a few weeks".
+- Insight DC 10: he fears "him" more than dying.
+- Persuasion DC 12: one extra fact. The chief stays in the east cave; the guard room is all asleep. Optional.
+- Medicine DC 12 (healer's kit in the chest): not starved, not wounded, just worn like something very old. Keep it vague.
+- Healing Word (Billy): 1d4+3 HP. Buys time for 2 more questions, then he fades. It does not save him (the wasting is not a wound).
+- Free him: he dies in their arms within a minute. Last words: "Get out of here before he returns!" Nothing more.
+- Leave him: costs nothing. Optional line: "Go. I'm used to it."
+- If left or missed and the party enters room 7, he dies offscreen (no last words).
+- Take the tally prop from the body.
+
+WHAT THE PARTY CAN'T DO
+- Save him. No level 1 spell reverses it.
+- Carry him out. He dies before they reach the hall.
+- Get a duration from him.
+- Learn that "he" is Ordec. No name.
+
+COMBAT IN ROOM 2 AND THE HALL (RULING)
+- Goblins never target Pip (orders: nobody dies). Stray arrows do not hit him.
+
+=====================================================================
+ROOM 3 (skeleton)
+=====================================================================
+Layout: cols 1-6, rows 2-6. Barred door at (7,4), sign (pin c) on the bars. Skeleton in the north half. Lever for this room at (10,5) in the hall.
+
+ACCESS (RULING)
+- The party cannot reach room 3 until they have escaped room 1. Nothing in it can be used from inside room 1.
+- Opens from the hall with the lever at (10,5).
+
+WHAT IS THERE
+- Old, clean skeleton. Goblin sign on the bars: "RESTING. DO NOT FEED." The goblins have checked three times.
+- Job: dark humor, plus a quiet hint about how long this has gone on.
+
+WHAT THE PARTY CAN DO (after escaping)
+- Read the sign: goblin scrawl, only Billy reads it. Others see crude drawings.
+- Investigation DC 10: bones very old and dry, no flesh. No number of years.
+- Medicine DC 12: died of neglect, not violence.
+- History or Religion DC 12 (Cassian, Billy): no god or guild marks, just a prisoner.
+- Search the skeleton (Investigation DC 10): it holds nothing.
+- Not usable for an ambush: the barred gate hides no one.
+- Gambit variant: prop the skeleton against the bars so the guards "check on it".
+
+WHAT THE PARTY CAN'T DO
+- Learn who it was. No name, no tags.
+- Revive it or talk to it (Toll the Dead is only a damage cantrip).
+
+OPEN QUESTIONS
+- Skeleton and Pip: leave the link unexplained (current plan).
+
+=====================================================================
+ROOM 4: HALL
+=====================================================================
+Layout: cols 8-10, long north-south corridor. Doors west to rooms 1, 2, 3. Door east at (11,12) to room 5. Door south at (9,19) to room 8.
+Torches at (10,4) and (10,15); the hall is lit. Levers on the east wall at (10,5), (10,10), (10,16).
+Guard table at (8-9,13), stools at (10,13) and (8,14). Gear chest at (10,11), unlocked.
+
+GUARDS (RULINGS)
+- Two Goblin Warriors, both awake, loudly arguing. One at (9,12), one on the stool at (10,13).
+- They fight to keep anyone from the chest.
+- A fight in the hall wakes nobody in room 5 (everyone there is asleep).
+- Lever pulls make no noise that draws the guards.
+- SURRENDER (RULING): the first guard to drop to 5 HP or less surrenders badly ("I am NOT a goblin"); the other fights on until he is alone and bloodied, then surrenders too. A surrendered goblin gives one rumor: the guard room is all asleep, the chief is to the east, and the key to the shaman's door hangs on a nail by the north door of room 5. Then he is tied up or bolts.
+
+GEAR CHEST (RULING)
+- Unlocked. Everyone's own gear returns, including Emily's cloak.
+- Payoff beat: "hands move first" flash when a PC grips their own weapon.
+
+=====================================================================
+ROOM 5: GUARD ROOM
+=====================================================================
+Layout: cols 12-19, rows 9-15. West door (11,12) to the hall. North door (15,8), locked, to room 6. South door (15,16) to room 7. East passage (20,12) to room 9.
+Table at (15-17,11-12), benches at (15-17,10) and (15-17,13), weapon rack at (19,10-11), barrels at (18-19,15). Key on a nail at (15,9) (pin d).
+
+GOBLINS (RULINGS)
+- 4 Goblin Warriors, all asleep in bunks at (13,9), (19,9), (13,15), (19,14). Already equipped.
+- A loud action wakes everyone.
+- A quiet action needs a Stealth check, DC 10, with advantage. Failure wakes the nearest sleeper.
+- The party can kill the sleepers. A melee attack against a sleeper within 5 ft is an automatic critical hit; ranged attacks only get advantage.
+- Woken goblins try to knock the party out, not kill (see GOBLIN KNOCK-OUT RULE below).
+- Only the last goblin alive runs to Nizzik (north door, room 6), not room 9. He grabs the key from the nail and spends an action opening the door. If he gets in, Nizzik is notified; at most two enemies at once. They do not warn the chief.
+- Goblins in room 5 never surrender (only room 4 guards and Nizzik do).
+- Player count is 4. No fifth goblin or bunk.
+
+LOOT
+- Rack: 3 goblin scimitars (no other weapons or bows).
+- Key to room 6 on the nail (Perception DC 10, or anyone with thieves' tools picks the lock, DC 12).
+- Rules sheet: "1. NO KILLING. 2. NO TALKING ABOUT BEFORE. 3. NO KILLING (SERIOUS)." Goblin script (Billy reads it).
+- Coin purse: 12 sp + 8 gp.
+- A surrendered hall guard's rumor points to the key at the north door.
+
+QUIET AND LOUD DETAIL
+- A failed quiet check wakes the nearest sleeper only.
+- A killing blow that drops a sleeper in one hit is quiet; a non-lethal hit is loud and wakes everyone.
+
+=====================================================================
+ROOM 6: SHAMAN'S DEN (Nizzik)
+=====================================================================
+Layout: cols 12-19, rows 3-7. Locked door at (15,8). Chalk circle radius 2 at (16,5). Altar and hourglass at (16,5) (pin e). Totems at (12,3), (19,3), (12,7), (19,7). Nizzik hides behind the altar.
+
+NIZZIK (RULINGS)
+- Goblin Warrior stats, HP 7. Fire Bolt, Minor Illusion, Healing Word, a lasting Death Ward (from the hooded one, caster unknown).
+- Social or combat. Calm him (Persuasion DC 12) or he fights.
+- Fire Bolt targets only Thorgar or Billy.
+- Uses the hourglass once in total, either in room 6 or in room 9 (rewinds himself or a goblin; the sand visibly flips).
+- Bloodied (3 HP or less) he runs for room 9 if the path is clear and warns the chief, bringing the hourglass with him. Room 9 starts alert and Nizzik joins that fight. The party normally blocks the door.
+- Death Ward: when it triggers (a killing blow), he stays at 1 HP, the ward ends, and he surrenders: he drops his weapon and begs instead of fleeing. A second killing blow kills him.
+- Woken goblins from room 5: only the last one comes, so at most two enemies at once.
+- Arcana DC 12 on Nizzik: an abjuration ward (Death Ward) is on him. The caster stays unknown.
+
+AFTER THE MERCY BEAT
+| Action                              | Check                        | DC |
+|-------------------------------------|------------------------------|----|
+| Spare him, get one answer           | Persuasion                   | 10 |
+| More answers                        | Intimidation                 | 12 |
+| Learn the hourglass power           | Persuasion or Intimidation   | 15 |
+- Taking the hourglass: a social check, or killing him.
+- Half-answers only: hooded one comes monthly at dusk, pays in silver with a seal, smells of ink and cold, no face; always asks "Do they dream?"; the circle is worn into the stone, no number; never told why.
+- If the party takes the hourglass, the hooded one notices it missing at the next visit (session 2 hook).
+
+=====================================================================
+ROOM 7: LARDER AND KITCHEN
+=====================================================================
+Layout: cols 12-19, rows 17-21. Doors: north (15,16) to room 5, west (11,18) to the hall, west (11,21) to room 8.
+Cauldron (14,19), table (16-18,19), shelf (15-19,17), crates (19,20) and (18,21), barrels (12,20) and (13,20).
+
+RULINGS
+- Empty room, no goblins.
+- No rations and no ammo tracking in this game, so no food or arrows to find.
+- Useful finds: 25 gp in scattered coin (Investigation DC 10) and 50 ft of rope in a barrel.
+- STEW (RULING): the cauldron holds the prisoners' stew, four bowls' worth. It smells really, truly bad (rot, boiled boots, old fish), so eating it takes nerve. Each PC who eats a bowl gets the benefits of a long rest (HP, spell slots, Rage, class resources), once, whether or not they know what it does. It is not a Long Rest for timing and does not refresh the hourglass; the camp's long rest still works.
+- Nature, Survival or Medicine DC 10 only gives knowledge: it is a restorative herb broth. A failed check gives no information; eating is a leap of faith. No stomach-ache joke.
+- Pip is too far gone for it.
+- PIP RULING: if the party left him or missed him and they enter room 7, Pip dies (offscreen, no last words). The party finds him dead if they return to room 2.
+- The stew is why the prisoners are never hungry or starving. Leave it unexplained.
+- Wine jug: just wine.
+- The party can enter from the hall via (11,18) without passing room 5.
+- Door (11,21) leads on to room 8.
+
+=====================================================================
+ROOM 8: CISTERN
+=====================================================================
+Layout: cols 3-10, rows 20-22. Doors: north (9,19) from the hall, east (11,21) from room 7. Knee-deep water on cols 3-8 (difficult terrain, 30 ft to cross). Plank walkway on the east, cols 9-10. Drain grate (pin f) at (3,21).
+Empty and quiet. Dead end.
+
+RULINGS
+- Memory flash: none in this room (yet).
+
+WHAT THE PARTY CAN DO
+- Cross the water (6 squares of difficult terrain). Wet clothes, no mechanical loss.
+- Investigation DC 10 on the grate: bolts are outside, roots thick and old.
+- Survival (Thorgar +3) or Nature DC 12: the roots are far too thick for a few weeks. Keep it vague, no number.
+- Cassian crawls the 30 ft pipe (Athletics or Acrobatics DC 8, roll) and sees a patch of forest, fireflies, stars. Warm air, crickets, resin smell.
+- Use it as a hideout (dead end, one hall door and one room 7 door).
+
+WHAT THE PARTY CAN'T DO
+- Open or break the grate (bolted from outside; roots too thick).
+- Squeeze past the roots, even Cassian.
+- Reach the outside. Tease only.
+- Get help by shouting. Nobody hears.
+
+=====================================================================
+ROOM 9: CHIEF'S DEN
+=====================================================================
+Layout: cave cols 23-32, rows 7-17. Entry: one-square corridor from room 5 along row 12, cols 20-22. Exit: one-square passage at (33-34,9) directly behind the throne, into room 10.
+Pillars (25,9), (29,12), (27,15), (24,16). Brazier (27,11). Throne (31,8-9). Loot heap (31-32,16).
+Start positions: Boss (32,9), Warriors (26,12) and (28,14).
+
+RULINGS
+- Goblin Boss + 2 Goblin Warriors, all awake. If Nizzik fled here, he joins with the hourglass (room 9 starts alert).
+- NO social check. The Boss will never release the party. He orders them back to their cell; nothing changes that.
+- Goblins try to knock the party out, not kill them.
+- No surrender here. Only room 4 guards and Nizzik surrender.
+- Boss at 5 HP or less flees through the passage into room 10 (chase scene).
+- Redirect Attack: he shoves a goblin forward.
+- The slip, mid-fight (a goblin falls or the Boss reaches half HP): "If you lot ever remember--" and a goblin shushes him. One PC hears "sleep now".
+
+WHAT THE PARTY CAN DO
+- Fight at the pillars (half cover; total cover for Cassian).
+- Shove someone into the brazier (DC 11 Dex save, 1d4 fire).
+- Loot the heap: 40 gp, 2 potions of Healing (2d4+2), a wax seal with a contract glyph (Religion or Arcana DC 12: no temple they know; it is a devil's mark, do not say so). No rope (it is in room 7).
+- Chase the Boss into room 10.
+- Take the hourglass from Nizzik if he fled here.
+
+WHAT THE PARTY CAN'T DO
+- Talk their way out or get the Boss to stand down.
+- Learn anything about Ordec from him (he only knows "the hooded one" pays).
+- Leave without passing the Boss, who holds the one-square passage.
+
+=====================================================================
+ROOM 10: CAVE MOUTH, AND THE OLD CAMP
+=====================================================================
+Layout: cave floor cols 35-38, rows 5-12, forest edge at col 39. Entry: one-square passage (33-34,9). No combat. Summer forest at night: crickets, fireflies, resin and cut grass.
+
+RULINGS
+- Exit flashback triggers when the first CONSCIOUS PC crosses the threshold.
+- Level 2 adds HP (average); no full heal. The camp long rest does that.
+- Boss fled uncaught: he runs out into the forest and vanishes. His bled-out corpse lies at the old camp. If caught or killed earlier, no corpse.
+- Nothing hunts the party tonight. If they ignore the trail, they find the camp either way.
+- Level-up memory cards: Hungarian (Memory Cards.txt).
+
+OLD CAMP (quarter mile from the cave mouth, not on the map)
+- Collapsed lean-to, fire ring with a young tree grown through it, flat cache stone with "escape".
+- Cache: a few rusty blades, flavor only (the party already has its gear).
+- Billy's journal in the waxed leather wrap: one page in his own handwriting. It says only: "Kijutottunk. Nem tudom mióta lehettünk bent. Megpihenünk és pirkadatkor tovább indulunk." ("We got out. I don't know how long we were inside. We'll rest and move on at dawn.")
+- The Boss's bled-out corpse, if he escaped.
+- Safe long rest. Closing image: the party at the camp they built, fire ring lit, the old tree overhead.
+
+=====================================================================
+GOBLIN KNOCK-OUT RULE (all goblins)
+=====================================================================
+- Orders: nobody dies. Goblin attacks never score critical hits.
+- They open with shortbows at range but switch to melee against PCs on low health.
+- A goblin melee hit that would drop a PC to 0 HP instead leaves the PC at 1 HP and Unconscious until they finish a short rest (2024 knock-out rule).
+- Ranged hits cannot knock out, which is why they close in.

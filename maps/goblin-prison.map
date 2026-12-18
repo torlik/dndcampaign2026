@@ -8,50 +8,50 @@ scale: 1 square = 5 ft
 # Furniture (touching same chars merge into one piece):
 #   T table | b bench | h shelf | B straw bed | K wood bunk | c crate | o barrel/bucket | s stool | r rat
 #   P pillar | F brazier/firepit | C cauldron | S skeleton | A altar+hourglass | t bone totem | H throne
-#   x party gear chest | $ loot heap | R weapon rack | p plank walkway | * wall torch | G drain grate | X party start (GM only)
+#   x party gear chest | $ loot heap | R weapon rack | p plank walkway | l cell lever | * wall torch | G drain grate | X party start (GM only)
 grid:
 ########################################
 ########################################
 #......#...#############################
 #.SSS..#...#t......t####################
 #......=..*#........####################
-#......#...#....A...###############,,,,_
+#......#..l#....A...###############,,,,_
 #......#...#........###############,,,,_
 ########...#t......t#####,,,,,,####,,,,_
-#......#...####L########,,,,,,,,H##,,,,_
-#......#...#KK....KK###,,P,,,,,,H,,,,,,_
-#......=...#...bbb.R###,,,,,,,,,,##,,,,_
+#......#...####L########,,,,,,,H,##,,,,_
+#......#...#KK....KK###,,P,,,,,H,,,,,,,_
+#......=..l#...bbb.R###,,,,,,,,,,##,,,,_
 #BB....#..x#...TTT.R###,,,,F,,,,,##,,,,_
 #BB....#...+...TTT..,,,,,,,,,P,,,##,,,,_
 ########TTs#...bbb..###,,,,,,,,,,#######
-#BB...o#s..#........###,,,,,,,,,,#######
+#BB...o#s..#......KK###,,,,,,,,,,#######
 #......#..*#KK....oo###,,,,P,,,,,#######
-#..XXX.=...####+########P,,,,,,$$#######
-#BB.BB.#...#...hhhhh#####,,,,,,#########
-#......#...+........####################
+#..XXX.=..l####+########P,,,,,,$$#######
+#......#...#...hhhhh#####,,,,,,#########
+#BB.BB.#...+........####################
 #########+##..C.TTT.####################
-###~~~~~~pp#.......c####################
+###~~~~~~pp#oo.....c####################
 ###G~~~~~pp+......c.####################
 ###~~~~~~pp#############################
 ########################################
 end
 # Room labels: number | col,row | name | gm-note
 rooms:
-1 | 3,15 | Cell A | party start: 3 straw beds, bucket, scratched wall (a), hinge (b)
-2 | 3,10 | Cell B | Pip the dying prisoner, straw
-3 | 3,4 | Cell C | skeleton, goblin sign (c)
-4 | 9,8 | Cell-block hall | guard table, 2 stools, 2 torches, party gear chest, 2 goblin guards
-5 | 15,14 | Guard room | 3 bunks, table, benches, weapon rack, 2 barrels, key (d)
+1 | 3,15 | Starting cell | party start: 3 straw beds, bucket, scratched wall (a), hinge (b)
+2 | 3,10 | Pip's cell | Pip the dying prisoner, straw
+3 | 3,4 | Skeleton cell | skeleton, goblin sign (c)
+4 | 9,8 | Cell-block hall | guard table, 2 stools, 2 torches, 3 cell levers, party gear chest, 2 goblin guards
+5 | 15,14 | Guard room | 4 bunks, table, benches, weapon rack, 2 barrels, key (d)
 6 | 15,3 | Shaman's den | locked, Nizzik, altar + hourglass (e), chalk circle, 4 totems
-7 | 15,19 | Larder and kitchen | firepit, cauldron, shelf, table, crates
+7 | 15,19 | Larder and kitchen | cauldron, shelf, table, crates, 2 barrels (one holds rope)
 8 | 6,21 | Cistern | knee-deep water, plank walkway, drain grate (f)
-9 | 27,13 | Chief's den | Goblin Boss, throne, 4 pillars, brazier, loot heap (g)
+9 | 27,13 | Chief's den | Goblin Boss + 2 warriors, throne, 4 pillars, brazier, loot heap (g)
 10 | 37,8 | Cave mouth | the way out, forest outside
 end
 # Points of interest (GM only): letter | col,row | text
 pins:
 a | 1,15 | scratched wall: escape
-b | 6,15 | rusted hinge, DC 12
+b | 6,16 | rusted hinge, DC 12
 c | 7,4 | goblin sign RESTING. DO NOT FEED.
 d | 15,9 | key to shaman door, Perception DC 10
 e | 16,5 | altar hourglass
@@ -60,19 +60,19 @@ g | 31,16 | chief's loot heap
 end
 # Decorations: circle | col,row | radius in squares (centre of the tile)
 decor:
-circle | 16,5 | 3
+circle | 16,5 | 2
 end
 # Enemy start positions (GM only): label | col,row | note
 tokens:
 G | 9,12 | hall guard, awake, behind the table
-Gz | 10,13 | hall guard, half asleep on the stool
-G | 14,12 | guard room, awake at the table
-G | 18,12 | guard room, awake at the table
-Gd | 17,14 | guard room, drunk
-Gz | 13,15 | guard room, asleep on a bunk
+G | 10,13 | hall guard, awake on the stool
+Gz | 13,9 | guard room, asleep in bunk
+Gz | 19,9 | guard room, asleep in bunk
+Gz | 19,14 | guard room, asleep in bunk
+Gz | 13,15 | guard room, asleep in bunk
 Pip | 1,11 | Pip the dying prisoner, lying on the straw bed, does not move
 N | 16,4 | Nizzik hiding behind the altar
-B | 31,9 | Goblin Boss near the throne and the exit passage
+B | 32,9 | Goblin Boss behind the throne at the exit passage
 G | 26,12 | chief's den warrior
 G | 28,14 | chief's den warrior
 end
