@@ -155,14 +155,7 @@ After the flashback the players know a hooded figure caught them last time, so e
 
 The closing image: the party resting in the camp they built themselves, fire ring lit again, the old tree overhead, and no memory of building it. End there, not on a decision.
 
-**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from the moments before the abduction or just after it, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. GM notes (English):
-
-| Player | Card gist (moment before or just after the abduction) | Question raised |
-|---|---|---|
-| Cassian | Leaving the tavern, the stranger reads the page he was copying: "Nice handwriting. We will need it." A guild-ringed hand counts coins at the alley end. | Who in his guild sold him, and what did Ordec want with a scribe? |
-| Emily | The stranger knows her name. Her wild fire flares but the sparks hang in the air like frozen stars. "Beautiful. Exactly what I was looking for." | What stopped her fire, and what does the stranger want from her magic? |
-| Thorgar | Rage will not come: the Fang, which always calms him, calms him now when he needs the fury; legs will not obey. The stranger kneels: "Is anyone waiting for you?" A wolf howls far off. Someone strips the Fang from his neck. | Why was he chosen, and what did the stranger want with the Fang? |
-| Billy | The stranger drinks to his health, the old trick turned on him. Billy prays and nothing answers, Leira's voice silent. A coin spins and never lands. "I heard you were special, reverend." | Why is Leira silent, and how did the stranger know him? |
+**Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from the moments before the abduction or just after it, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. The card texts are in `Session 1 Memory Cards.txt`, and the printable sheet (cards plus each player's flashback beat) is `Session 1 Memory Cards.pdf`.
 
 Level 2 tie (2024 features). The battle flashback is old knowledge returning, which is why the feature wakes up:
 
@@ -187,5 +180,5 @@ Notes:
 
 ## Open questions and prep
 
-- [ ] Proofread the Hungarian opening (draft).
+- [x] Proofread the Hungarian opening.
 - [ ] Print GM map and player map (or share screen).
