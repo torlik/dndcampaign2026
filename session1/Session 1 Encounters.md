@@ -87,7 +87,12 @@ Room 8 (cols 3-10, rows 20-22): knee-deep water = difficult terrain, plank walkw
 - Always asks: "Do they dream?"
 - The circle is worn into the stone under the chalk. He won't say how long. No number.
 - Never been told why, careful not to wonder.
-**The hourglass.** Everyone's vision swims, a word sits on the tip of the tongue (memory flash). Sand has never run out. If the party takes it: the ritual lapses and the cage's time slips. Clock starts: the hooded one notices at the next monthly visit (a week or two of in-game time).
+**The hourglass.** Everyone's vision swims, a word sits on the tip of the tongue (memory flash). Sand never runs out. An artifact Ordec got from Kronnos in their deal, handed to the goblins to contain escape attempts.
+- **Power:** rewinds one round of time for one creature within 60 ft (18 m): the user, an ally or an enemy.
+- **Rules:** an action to turn it; the target returns to its position, HP, conditions and **all resources** (spell slots, abilities, reactions) from the start of the previous round; once per long rest. Death: it only revives a creature that went from conscious to dead within a single round (it returns conscious). A creature that lay unconscious for a round and then died returns unconscious.
+- **Not known in session 1** unless the party interrogates Nizzik after the fight: Intimidation or Persuasion DC 15 and he explains it. If they kill Nizzik before finding the hourglass, or never ask, they learn it later in the campaign.
+- **Nizzik may use it in a fight:** if he fights, or flees to room 9 and grabs it, he can rewind a goblin once (a goblin the party just killed gets back up, the Boss regains lost HP). The party sees the sand flip and a creature jerk back a round. Once per long rest also applies to him.
+- **If the party takes it:** the hooded one notices it is missing at the next visit (session 2 hook).
 **Handout.** Maintenance log: "Prisoners: still alive. Asked nothing. Said nothing. Good."
 **If it goes badly.** Nizzik fights as Goblin Warrior (HP 7) with Fire Bolt, Minor Illusion.
 
@@ -104,18 +109,29 @@ Room 8 (cols 3-10, rows 20-22): knee-deep water = difficult terrain, plank walkw
 **Loot heap.** 40 gp in mixed coin, 2 potions of Healing (2d4+2), a wax seal with a contract glyph that matches no church (Religion DC 12 or Arcana DC 12: not any temple they know; **a devil's mark**, do not say so). A rope + hooks for climbing. Nothing magical beyond the potions.
 **Adjust.** 5 PCs: Boss + 3 Warriors. Weak party? Drop a Warrior and make the Boss flee at half HP.
 
-## Encounter 6 — Cave mouth (room 10) · Closing scene
+## Encounter 6 — Cave mouth (room 10) · Exit flashback
 
 No combat. Cave mouth at cols 35-39, rows 5-12. Outside is a **forest in summer**, warm night, crickets, fireflies, the smell of resin and cut grass after cold stone.
 
-**Exit flashback.** They have escaped before, by this exact route. When the first PC crosses the threshold, read the shared flashback (`Session 1 Read Aloud.txt`). First they relive the battle with the goblins, one beat per PC showing the old skill that returns (the level 2 feature). Then they run out of the cave mouth into the same forest, where a hooded stranger waits among the trees, raises a hand, speaks a weird spell, and then blackness. The face stays hidden (Ordec; do not name him). Then hand out the four memory cards as private detail. The recovered memory is the level-up, and each card pays off as a level 2 feature: Cassian, Cunning Action; Emily, Font of Magic and Metamagic (Twinned Spell); Thorgar, Danger Sense and Reckless Attack; Billy, Channel Divinity (Divine Spark, necrotic). Players read their card while they level up. Do not explain the memories.
+**Exit flashback.** They have escaped twice before; the flashback is the second escape, by this exact route, when Ordec anticipated it. When the first PC crosses the threshold, read the shared flashback (`Session 1 Read Aloud.txt`). First they relive the battle with the goblins, one beat per PC showing the old skill that returns (the level 2 feature). Then they run out of the cave mouth into the same forest, where a hooded stranger waits among the trees, raises a hand, speaks a weird spell, and then blackness. The face stays hidden (Ordec; do not name him). Then hand out the four memory cards as private detail. The recovered memory is the level-up, and each card pays off as a level 2 feature: Cassian, Cunning Action; Emily, Font of Magic and Metamagic (Twinned Spell); Thorgar, Danger Sense and Reckless Attack; Billy, Channel Divinity (Divine Spark, necrotic). Players read their card while they level up. Do not explain the memories.
 
-Then a long quiet beat and the closing image. Pick one (GM decides before play):
-1. Smoke through the trees from a village or camp; first human contact next session.
-2. The altar hourglass (if taken) does something faint and unsettling as dawn comes (sand runs upward, or a hum).
-3. A rider on a distant ridge with a symbol that makes one PC's stomach turn (suggest Emily: the syndicate; or Billy: the seaside noble).
-4. Physical wrongness: a trail or milestone swallowed by trees far too old and wide for the few weeks they believe have passed.
-End on the image, not a decision.
+After the flashback and the level-up, a faint game trail leads through the trees to the old camp (Encounter 7).
+
+## Encounter 7 — The old camp · Rest scene and closing image
+
+No combat. A clearing about a quarter mile from the cave mouth, not on the map. The night is safe: nothing is hunting them yet. Followable by a faint trail, or Perception or Survival DC 10 to spot it.
+
+**What they find.**
+- A collapsed lean-to of branches and rotted cloth.
+- A stone fire ring furred with moss, with a young tree grown up through the middle, trunk as thick as a thigh.
+- A cache under a flat stone, wrapped in waxed leather: 2 shortswords, 1 longsword, 4 daggers, a hand axe. Rust-spotted but serviceable. Enough to arm everyone (martial weapons for Thorgar, a dagger or two for Cassian and Emily, a simple weapon for Billy). Rotted bedrolls and a cracked waterskin: nothing else usable.
+- A word scratched into the cache stone: **escape**, in the same hand as the cell wall. The knots on the leather wrap are Cassian's, a sword grip fits Thorgar's hand, and so on. Each PC may notice one small detail that is clearly theirs.
+
+**The twist.** This is their camp. They made it after their **first** escape, which succeeded, some time ago. Do not say how long. The old gear and the grown tree are the physical wrongness; let the players assume months. Escape history: first escape succeeded (the camp); Ordec retook them (how is open, revealed later); second escape, the flashback, failed because Ordec anticipated it and waited at the cave mouth; tonight is the **third**, and they got out much faster than the last two times, so he is not ready.
+
+**Rest.** A safe long rest. HP and resources restored. If the hourglass is taken, the hooded one's visit is a session 2 problem, not tonight.
+
+**Closing image.** The party resting in the camp they built themselves: fire ring lit again, the old tree overhead, weapons laid out, the forest breathing around them, and no memory of building any of it. End there, not on a decision.
 
 ## Leveling
 
@@ -125,7 +141,5 @@ Milestone leveling, no XP awarded. Party reaches level 2 at the cave mouth. Enco
 
 - [ ] Print GM map; print player map for the table (or share screen).
 - [ ] Print 4 memory cards (`Session 1 Memory Cards.txt`, Hungarian).
-- [ ] Pick the closing image.
-- [ ] Decide: does the clock start if the altar hourglass is taken? Suggested yes: hooded rider appears in session 2.
 - [ ] Keep Kronnos / Keeper of Hours unspoken.
 - [ ] Never state a duration of imprisonment. "A while", "some time now".

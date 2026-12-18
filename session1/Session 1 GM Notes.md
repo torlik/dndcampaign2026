@@ -16,7 +16,7 @@ The party is the fuel for a stolen god's prison. Kronnos, neutral god of time (o
 
 ## Session at a glance
 
-About 4.5 to 5 hours of scenes, from waking in a cell to stepping out of the cave at night. Ends with the party at level 2. Leave about an hour spare for introductions, rules questions and breaks.
+About 4.5 to 5 hours of scenes, from waking in a cell, through the cave mouth, to resting at the old camp. Ends with the party at level 2. Leave about an hour spare for introductions, rules questions and breaks.
 
 | Beat | Rooms | Time | Payoff |
 |---|---|---|---|
@@ -25,7 +25,8 @@ About 4.5 to 5 hours of scenes, from waking in a cell to stepping out of the cav
 | 3. Guard room | 5 | 60 min | Gear, the key, the goblins' rules sheet |
 | 4. Detours | 7, 8, 6 | 30 to 60 min | Nizzik the shaman, the altar hourglass |
 | 5. Chief's den | 9 | 60 min | Boss encounter, the slip, the seal on the loot |
-| 6. Cave mouth | 10 | 30 to 40 min | First night outside, memory cards, level 2 |
+| 6. Cave mouth | 10 | 30 to 40 min | First night outside, exit flashback, level 2 |
+| 7. Old camp | n/a | 20 to 30 min | Gear, the twist (it is their camp), long rest, closing image |
 
 Goals:
 - Establish the amnesia and the strangers-in-a-cell dynamic.
@@ -124,7 +125,7 @@ Nizzik is the one goblin who understands that this job is above his pay grade, a
   - The hooded one always asks the same question: "Do they dream?"
   - The chalk circle is worn into the stone under the chalk. He will not say how long it has been used, and he does not give a number.
   - He has never been told why, and he is careful not to wonder.
-- **The altar hourglass (pin e).** The tool for the monthly "maintenance": an hourglass of dark glass and old brass, too fine and too old for a goblin warren, inscribed in a script that makes everyone's vision swim. It channels the stolen time magic that keeps the memory spell going. Nizzik turns it once a month and swears the sand has never run out. If the party takes it, the monthly re-cast lapses, the spell wears off faster, and a clock starts: the hooded one notices at the next visit. If they leave it, nothing changes.
+- **The altar hourglass (pin e).** An hourglass of dark glass and old brass, too fine and too old for a goblin warren, inscribed in a script that makes everyone's vision swim. Ordec got it from Kronnos in their deal and gave it to the goblins to contain escape attempts. It rewinds one round of time for one creature within 60 ft (18 m), the user, an ally or an enemy. Once per long rest, it also restores all the target's resources, spell slots included, and it only revives a creature that went from conscious to dead within a single round (a creature that lay unconscious a round before dying returns unconscious). Nizzik may use it in a fight (once). He swears the sand has never run out. The power stays hidden in session 1 unless the party interrogates Nizzik after the fight (Intimidation or Persuasion DC 15); if they kill him before finding it, or never ask, they learn it later in the campaign. If the party takes it, the hooded one notices it is missing at the next visit (session 2 hook). Rules in `Session 1 Encounters.md`.
 - **Props for dark humor.** His maintenance log reads "Prisoners: still alive. Asked nothing. Said nothing. Good." If the talk goes badly, he falls back on a Goblin Warrior stat block with a cantrip or two.
 
 ## Mystery threads and the century twist
@@ -135,7 +136,7 @@ Session 1 plants six seeds and answers none of them.
 |---|---|---|---|
 | "escape" | Room 1, pin a | A single word scratched into the wall, in a hand that may be one of theirs | That the party wrote it themselves and forgot (a later memory event), and that the Ledger-Keeper is Kronnos, a god of time |
 | The faint tavern memory | Room 1, memory cards | Each PC half-remembers a tavern night: a hearth, a fiddler, a round of drinks, a stranger's laugh, no face | Same stranger (Ordec), different taverns, different nights; what the drinks did |
-| The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it channels stolen time magic and powers the memory spell |
+| The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it is an artifact of Kronnos that rewinds one round of time |
 | The boss's slip | Room 9 | "If you lot ever remember--" | Why remembering matters |
 | The seal on the loot | Room 9, pin g | A wax seal with a contract glyph that matches no church | That it is the devil's mark |
 | "Do they dream?" | Room 6, Nizzik | The hooded one's one recurring question | Whether a god or a devil is whispering in their dreams |
@@ -148,19 +149,17 @@ Protecting the century twist:
 
 ## Ending and level-ups
 
-The session ends at the cave mouth with everyone reaching level 2, so the players can level up between sessions.
+Everyone reaches level 2 at the cave mouth. The session then ends at the old camp, after a long rest.
 
 **Outside.** The prison sits in a forest. It is summer, a warm night, with crickets and fireflies. The party steps out with no idea where they are.
 
-**Exit flashback.** The party has escaped before, by this exact route. As the first PC crosses the threshold, read the shared flashback (`Session 1 Read Aloud.txt`). It runs in two parts: first they relive the earlier battle with the goblins, one beat per PC showing the old skill that returns (the level 2 feature); then they run out the same cave mouth into the same forest, where a hooded stranger waits among the trees, raises a hand, speaks a weird spell, and then blackness. Hidden face; he is Ordec, but do not name him. It explains the scratched "escape" and Pip's warning ("before he returns"), and shows that leaving is not the same as being free. Then hand out the memory cards as private detail. The memory returning is the level-up: each card pays off as a level 2 feature (below).
+**Exit flashback.** The party has escaped twice before; this flashback is the second escape, by this exact route, when Ordec anticipated it. As the first PC crosses the threshold, read the shared flashback (`Session 1 Read Aloud.txt`). It runs in two parts: first they relive the earlier battle with the goblins, one beat per PC showing the old skill that returns (the level 2 feature); then they run out the same cave mouth into the same forest, where a hooded stranger waits among the trees, raises a hand, speaks a weird spell, and then blackness. Hidden face; he is Ordec, but do not name him. It explains the scratched "escape" and Pip's warning ("before he returns"), and shows that leaving is not the same as being free. Then hand out the memory cards as private detail. The memory returning is the level-up: each card pays off as a level 2 feature (below).
 
 After the flashback the players know a hooded figure caught them last time, so expect them to run or watch the trees. Let them: nobody is waiting tonight (Ordec does not know yet).
 
-The closing image. After the cards, end on one of these, not on a decision:
-- Smoke through the trees from a village or camp, with first human contact waiting.
-- The altar hourglass, if they took it, doing something faint and unsettling as dawn comes.
-- A rider on a distant ridge, wearing a symbol that makes one PC's stomach turn.
-- Physical wrongness: a trail or milestone swallowed by trees far too old for the few weeks they believe have passed.
+**The old camp.** After the flashback and level-up, a faint trail leads to a clearing a quarter mile away: a collapsed lean-to, a fire ring with a young tree grown through it, and a cache of serviceable but rusty blades (swords and daggers) under a flat stone. A word scratched on the stone, **escape**, matches the cell wall. The twist: the party made this camp after their first escape, which succeeded, some time ago, and never remembers it. The flashback is their second escape, when Ordec anticipated the route. Tonight is the third, and much faster than the last two, so he is not ready. Safe long rest here. Full details in `Session 1 Encounters.md`.
+
+The closing image: the party resting in the camp they built themselves, fire ring lit again, the old tree overhead, and no memory of building it. End there, not on a decision.
 
 **Memory cards.** Each player gets a short private card with one recovered memory, to read while they level up. Single clear fragment from the moments before the abduction or just after it, different for each character, raises a question and answers none. Keep time vague: no durations, no "years". Player-facing text is Hungarian only: `Session 1 Memory Cards.txt`. Print each card separately. GM notes (English):
 
@@ -195,7 +194,4 @@ Notes:
 ## Open questions and prep
 
 - [ ] Proofread the Hungarian opening (draft).
-- [ ] Pick the closing image for the cave mouth.
-- [ ] Decide what happens if the party takes the altar hourglass: does the clock start? Suggested yes: hooded rider appears in session 2.
-- [ ] Which region the forest is in, and what stands in it now (a century has passed).
 - [ ] Print GM map and player map (or share screen).

@@ -30,7 +30,6 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 - Time magic, a power Ordec draws from Kronnos.
 - It **wears off as time passes**. That is why the hooded one comes monthly: to re-cast it.
 - Recovered memories bring back **powers** too. Each level = a chunk of memory returning.
-- Taking the altar hourglass in session 1 stops the monthly re-cast. The spell then wears off faster, and the hooded one notices at the next visit (session 2 hook).
 
 ### What the party remembers
 - Each remembers a faint tavern night: hearth, fiddler, a round of drinks, a stranger's laugh, no face.
@@ -38,7 +37,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 - Missing: the kidnapping, and the whole time in the prison.
 
 ### Outside time
-- The prison sits in a **forest**, in **summer**. Which region, and what stands there now, is still open.
+- The prison sits in a **forest**, in **summer**. Region and what stands there now are left for session 2; the party has no idea where they are at the end of session 1.
 - **About 100 years** have passed in the world while the party sat in the time bubble. Nothing they remember exists as they knew it: people they knew are dead, places are changed or gone.
 - Some organizations, cults, guilds or families may still survive after a century (the syndicate, the thieves' guild, a temple of Leira). Decide per hook; survivors are changed and older.
 - The players still believe weeks or months. Never say a duration in session 1. The 100-year reveal is a later beat.
@@ -52,7 +51,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 
 ### How memories return
 - **Memory events = level-ups.** Memories return usually at the **end of a session**, or at the **end of a storyline** the GM builds. Each return is a level-up: the players remember past experiences and regain powers.
-- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2. The shared memory is an **earlier escape** by the same route, ending when a hooded stranger (Ordec) raised a hand, cast a weird spell, and everything went black. The party was recaptured and the memory spell re-cast. Individual memory cards add private detail.
+- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2. Escape history: the **first** escape succeeded (they built a camp near the cave and were later retaken; how is open). The **second** escape, by the same route, is the shared memory: Ordec anticipated it, and a hooded stranger (Ordec) raised a hand, cast a weird spell, and everything went black. The party was recaptured and the memory spell re-cast. Session 1 is the **third** escape, much faster than the last two. Individual memory cards add private detail.
 - Each return also weakens the soul link slightly (it never breaks fully) and may shrink soul-glow.
 - Between events, small unexplained flashes (a smell, a name, a reflex) keep the mystery going.
 - Link to Billy: he cannot contact Leira until enough memory is back (probably level 3).
@@ -71,7 +70,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 ## Notes for session 1 (changes from the old GM notes)
 - Tavern memory: different taverns, different nights, same stranger. Edit the room 1 text (the old notes say "one night" and "same tavern").
 - Time clues: the party does not age, but the outside world may not have stood still. Keep durations vague. Never say "years".
-- Hourglass: stolen Kronnos time magic, used for the monthly spell.
+- Hourglass: an artifact Ordec got from Kronnos in their deal, given to the goblins to contain escapes. Rewinds one round of time for one creature within 60 ft (18 m), friend or foe, restoring all resources including spell slots; once per long rest. Hidden in session 1 unless the party interrogates Nizzik (DC 15). If taken, the hooded one notices it is missing (session 2 hook).
 - Wax seal on the loot heap: the devil's mark. Do not say so.
 - Goblins' orders ("don't kill, don't talk about before, keep them weak") now have a real reason: bodies must stay alive, and memory must stay suppressed.
 
