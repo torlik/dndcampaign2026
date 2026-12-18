@@ -157,7 +157,7 @@ Guard table at (8-9,13), stools at (10,13) and (8,14). Gear chest at (10,11), un
 GUARDS (RULINGS)
 - Two Goblin Warriors, both awake, loudly arguing. One at (9,12), one on the stool at (10,13).
 - They fight to keep anyone from the chest.
-- A fight in the hall wakes nobody in room 5 (everyone there is asleep).
+- A fight in the hall wakes nobody in room 5 (only loud actions inside room 5 wake its sleepers).
 - Lever pulls make no noise that draws the guards.
 - SURRENDER (RULING): the first guard to drop to 5 HP or less surrenders badly ("I am NOT a goblin"); the other fights on until he is alone and bloodied, then surrenders too. A surrendered goblin gives one rumor: the guard room is all asleep, the chief is to the east, and the key to the shaman's door hangs on a nail by the north door of room 5. Then he is tied up or bolts.
 
@@ -173,7 +173,7 @@ Table at (15-17,11-12), benches at (15-17,10) and (15-17,13), weapon rack at (19
 
 GOBLINS (RULINGS)
 - 4 Goblin Warriors, all asleep in bunks at (13,9), (19,9), (13,15), (19,14). Already equipped.
-- A loud action wakes everyone.
+- A loud action inside room 5 wakes everyone there. Actions in other rooms do not.
 - A quiet action needs a Stealth check, DC 10, with advantage. Failure wakes the nearest sleeper.
 - The party can kill the sleepers. A melee attack against a sleeper within 5 ft is an automatic critical hit; ranged attacks only get advantage.
 - Woken goblins try to knock the party out, not kill (see GOBLIN KNOCK-OUT RULE below).
@@ -208,13 +208,8 @@ NIZZIK (RULINGS)
 - Arcana DC 12 on Nizzik: an abjuration ward (Death Ward) is on him. The caster stays unknown.
 
 AFTER THE MERCY BEAT
-| Action                              | Check                        | DC |
-|-------------------------------------|------------------------------|----|
-| Spare him, get one answer           | Persuasion                   | 10 |
-| More answers                        | Intimidation                 | 12 |
-| Learn the hourglass power           | Persuasion or Intimidation   | 15 |
+- Persuasion or Intimidation DC 15: he explains the hourglass power. That is the only information social checks get from him.
 - Taking the hourglass: a social check, or killing him.
-- Half-answers only: hooded one comes monthly at dusk, pays in silver with a seal, smells of ink and cold, no face; always asks "Do they dream?"; the circle is worn into the stone, no number; never told why.
 - If the party takes the hourglass, the hooded one notices it missing at the next visit (session 2 hook).
 
 =====================================================================

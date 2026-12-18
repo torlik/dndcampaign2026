@@ -56,7 +56,7 @@ Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cann
 - Hits Cassian or Emily first (softest AC). Fights to keep the party from the chest. The noise does not carry to room 5.
 - The first guard to drop to 5 HP or less surrenders badly ("I am NOT a goblin"); the other fights on until he is alone and bloodied, then surrenders too. A surrendered goblin gives one rumor: the guard room is all asleep, the chief is to the east, and the key to the shaman's door hangs on a nail by the north door of room 5. Then he is tied up or bolts.
 **Overheard before the fight** (Perception DC 8; Billy understands the Goblin words, the others catch only tone): argument about whose turn it is to feed "the meat". Optional line: "this shift's been in my family for generations".
-**Adjust.** Fighting in the hall wakes nobody in room 5 (they are asleep). If the party avoids the fight, they can sneak past while the guards argue (advantage on Stealth) or just use the gambit.
+**Adjust.** Fighting in the hall wakes nobody in room 5 (only loud actions inside room 5 wake its sleepers). If the party avoids the fight, they can sneak past while the guards argue (advantage on Stealth) or just use the gambit.
 **Non-combat.** Gambit: PC plays dead, Deception DC 10. Both guards rush in to check (orders: no killing). With an ambush set at the door, the party gets a surprise round. Free grapple/Sneak Attack/Shove.
 
 ## Encounter 2 — Guard room (room 5) · Low
@@ -64,7 +64,7 @@ Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cann
 **Setup.** 4 Goblin Warriors, all asleep in bunks. 4 bunks: (12-13,9), (18-19,9), (12-13,15), (18-19,14); one sleeper in each, at (13,9), (19,9), (13,15), (19,14). Table at the center (cols 15-17, rows 11-12), benches at (15-17,10) and (15-17,13). Barrels at (18,15),(19,15) (rolled over = difficult terrain for 1 turn). Weapon rack on the east wall at (19,10-11). Key on nail (d) at (15,9), by the north door (15,8) to room 6; Perception DC 10, or a thief can pick the shaman's lock (DC 12, thieves' tools). The goblins are already equipped.
 **Cover.** Table = half cover (large). Bunks = half cover.
 **Waking rules.**
-- A loud action (fight, shouting, crash, spell blast) wakes everyone.
+- A loud action inside room 5 (fight, shouting, crash, spell blast) wakes everyone there. Noise in other rooms does not.
 - A quiet action (walking, taking the key, lifting a weapon, a killing blow that drops a sleeper in one hit) needs a Stealth check, DC 10, with advantage. On a failure, the nearest sleeper wakes.
 - A hit that does not kill is loud, so it wakes everyone.
 **Approaches.**
@@ -85,8 +85,8 @@ Room 8 (cols 3-10, rows 20-22): knee-deep water (cols 3-8) = difficult terrain, 
 
 **Setup.** Locked door at (15,8). Key from room 5 nail, or lockpick DC 12. Nizzik shrieks behind the door when he hears the noise; when the key opens the lock he hides behind the altar. Chalk circle radius 2 centered on (16,5). Four bone totems at room corners (12,3),(19,3),(12,7),(19,7). Altar at (16,5): hourglass of dark glass and old brass.
 **Getting him to talk.**
-- Persuasion DC 12 calms him, one answer; each extra offer/leverage = another answer (food, a safe path out, a promise he won't be blamed).
-- Billy speaks Goblin: advantage on Persuasion; plays Leira's priest card (Deception +0 but Insight 5).
+- Persuasion DC 12 calms him so he stops fighting (food, a safe path out, a promise he won't be blamed all help). Social checks never get anything out of him except the hourglass power (below).
+- Billy speaks Goblin: advantage on Persuasion.
 - Insight DC 10: he's terrified of someone else.
 - If talk fails, he fights (stat block above). Rules:
   - Fire Bolt targets only Thorgar or Billy, never Emily or Cassian (orders: nobody dies).
@@ -94,12 +94,7 @@ Room 8 (cols 3-10, rows 20-22): knee-deep water (cols 3-8) = difficult terrain, 
   - Bloodied (3 HP or less) he runs for room 9 if the path is clear, and warns the chief, bringing the hourglass with him. Room 9 starts alert, and Nizzik joins that fight. The party is normally in the doorway, so this is rare.
   - Death Ward: when it triggers (a killing blow), he stays at 1 HP, the ward ends, and he surrenders: he drops his weapon and begs for mercy instead of fleeing. Then the party can interrogate him.
 - Arcana DC 12 on Nizzik: an abjuration ward is on him (Death Ward). The caster is unknown; nothing points to anyone.
-- After the mercy beat, DCs: spare him and get one answer, Persuasion DC 10; more answers, Intimidation DC 12; learn the hourglass power, Persuasion or Intimidation DC 15. They can take the hourglass with a social check, or by killing him (a second killing blow works; the ward is spent).
-**He can say** (half-answers only):
-- Hooded one comes monthly at dusk, pays in silver with a seal, smells of ink and cold, no face.
-- Always asks: "Do they dream?"
-- The circle is worn into the stone under the chalk. He won't say how long. No number.
-- Never been told why, careful not to wonder.
+- After the mercy beat: learn the hourglass power with Persuasion or Intimidation DC 15. That is the only information he gives. They can take the hourglass with a social check, or by killing him (a second killing blow works; the ward is spent).
 **The hourglass.** Everyone's vision swims, a word sits on the tip of the tongue (memory flash). Sand never runs out. An artifact Ordec got from Kronnos in their deal, handed to the goblins to contain escape attempts.
 - **Power:** rewinds one round of time for one creature within 60 ft (18 m): the user, an ally or an enemy.
 - **Rules:** an action to turn it; the target returns to its position, HP, conditions and **all resources** (spell slots, abilities, reactions) from the start of the previous round; once per long rest. Death: it only revives a creature that went from conscious to dead within a single round (it returns conscious). A creature that lay unconscious for a round and then died returns unconscious.
@@ -140,7 +135,7 @@ No combat. A clearing about a quarter mile from the cave mouth, not on the map. 
 - **The Boss's corpse.** If the Boss fled room 9 and the party did not catch him, his bled-out body lies at the camp, found when they arrive. No explanation of why he came here. If they caught or killed him earlier, there is no corpse.
 - A word scratched into the cache stone: **escape**, in the same hand as the cell wall. The knots on the leather wrap are Cassian's, a sword grip fits Thorgar's hand, and so on. Each PC may notice one small detail that is clearly theirs.
 
-**The twist.** This is their camp. They made it after their **first** escape, which succeeded, some time ago. Do not say how long. The old gear and the grown tree are the physical wrongness; let the players assume months. Escape history: first escape succeeded (the camp); Ordec retook them (how is open, revealed later); second escape, the flashback, failed because Ordec anticipated it and waited at the cave mouth; tonight is the **third**, and they got out much faster than the last two times, so he is not ready.
+**The twist.** This is their camp. They made it after their **first** escape, which succeeded, some time ago. Do not say how long. The old gear and the grown tree are the physical wrongness; let the players assume months. Escape history: first escape succeeded (the camp); Ordec's people found and retook them in their sleep at the camp; second escape, the flashback, failed because Ordec anticipated it and waited at the cave mouth; tonight is the **third**, and they got out much faster than the last two times, so he is not ready.
 
 **Rest.** A safe long rest (the room 7 stew, if eaten, did not count as one). HP and resources restored. If the hourglass is taken, the hooded one's visit is a session 2 problem, not tonight.
 

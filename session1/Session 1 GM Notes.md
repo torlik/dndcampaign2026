@@ -6,7 +6,7 @@ GM only. Rules: 2024 (5.5e). Full stat blocks, coordinates and tactics are in `S
 
 The party is the fuel for a stolen god's prison. Kronnos, neutral god of time (older names: the Ledger-Keeper, the Keeper of Hours), is imprisoned in Avernus. Ordec Vail made a deal with him to save his wife, then dodged the price (accelerated aging) by making a second deal with a devil. The devil imprisoned Kronnos, gave Ordec part of his power, and gets the party's souls to feed on. The devil, **Ssethkorr** (a Chain Devil, final boss around level 6 or 7), also siphons some of Kronnos's powers for itself (hidden angle).
 
-- **The party:** each was taken from a different tavern on a different night, drunk. They are held in a prison inside a time bubble. They do not age there. About **100 years** have passed outside.
+- **The party:** each was taken from a different tavern on a different night, drunk. They are held in a prison. They do not age while held (Ordec's stolen time magic). About **100 years** have passed outside.
 - **The memory spell:** time magic stolen from Kronnos. It wears off with time; the hooded one (Ordec or an agent) visits monthly to re-cast it. Remembering weakens the link between the souls and the devil, but never breaks it.
 - **The pact:** the devil needs the souls' bodies alive. If **all** the souls die, the pact breaks and Kronnos is freed. A single death changes nothing.
 - **The goblins:** hired muscle with three orders: don't kill the prisoners (bodies must stay alive), don't talk about "before" (memory must stay suppressed), keep them weak. They do not know why. A hooded contact pays them monthly.
@@ -40,7 +40,7 @@ Goals:
 
 | # | Room | What is in it |
 |---|---|---|
-| 1 | Starting cell | Party start: three straw beds, a bucket, scratched wall |
+| 1 | Starting cell | Party start: four straw beds, a bucket, scratched wall |
 | 2 | Pip's cell | The dying prisoner, straw |
 | 3 | Skeleton cell | A skeleton and a goblin-made sign |
 | 4 | Cell-block hall | Guard table, two stools, two torches, three cell levers on the east wall, the party's gear chest |
@@ -79,7 +79,7 @@ Each room has one job: give the players something to try, something to find, or 
 - Room 3: a skeleton, and a sign on the bars reading "RESTING. DO NOT FEED." The goblins have checked three times.
 
 ### Room 5, Guard room
-- All four goblins sleep in bunks. A loud action wakes everyone; a quiet one needs Stealth DC 10 with advantage. They can be killed in their sleep (a melee attack within 5 ft is an automatic critical hit; ranged only gets advantage). If woken, they try to knock the party out, not kill them, and only the last goblin alive grabs the key and runs to Nizzik's door (room 6; opening it costs an action), not to the chief.
+- All four goblins sleep in bunks. A loud action inside room 5 wakes everyone there (noise in other rooms does not); a quiet one needs Stealth DC 10 with advantage. They can be killed in their sleep (a melee attack within 5 ft is an automatic critical hit; ranged only gets advantage). If woken, they try to knock the party out, not kill them, and only the last goblin alive grabs the key and runs to Nizzik's door (room 6; opening it costs an action), not to the chief.
 - The rack holds 3 goblin scimitars (spare melee weapons). The goblins are already equipped.
 - A rules sheet is nailed to the wall: "1. NO KILLING. 2. NO TALKING ABOUT BEFORE. 3. NO KILLING (SERIOUS)."
 - The key to the shaman's door hangs on a nail (pin d, Perception DC 10). Anyone with thieves' tools can pick the lock instead.
@@ -119,18 +119,14 @@ Nizzik is the one goblin who understands that this job is above his pay grade, a
 
 - **Who he is.** Once a month he re-chalks the circle and recites words from a scroll he cannot read. He memorized the sounds and is never sure he gets them right. He fears the hooded one far more than the party.
 - **First contact.** He shrieks behind the locked door when he hears the commotion. The key from the nail (pin d) opens it, and he hides behind the altar.
-- **Getting him to talk.** Persuasion DC 12 calms him and earns one answer; each extra offer or piece of leverage earns another. Insight DC 10 tells them he is terrified of someone else. If talk fails he fights (Fire Bolt only at Thorgar or Billy; one hourglass use). A lasting Death Ward is on him (Arcana DC 12 spots it, caster unknown): when it triggers, he stays at 1 HP, surrenders and begs for mercy instead of fleeing, and then the party can interrogate him (Persuasion DC 10 for one answer, Intimidation DC 12 for more, DC 15 for the hourglass power). Bloodied (3 HP or less) he runs for room 9 if the path is clear, taking the hourglass with him, and warns the boss, so room 9 starts with the goblins ready and Nizzik joins that fight.
-- **What he can tell them (half-answers only):**
-  - The hooded one comes once a month at dusk, pays in silver with a seal, smells of ink and cold, and never shows a face.
-  - The hooded one always asks the same question: "Do they dream?"
-  - The chalk circle is worn into the stone under the chalk. He will not say how long it has been used, and he does not give a number.
-  - He has never been told why, and he is careful not to wonder.
+- **Getting him to talk.** Persuasion DC 12 calms him so he stops fighting. Insight DC 10 tells them he is terrified of someone else. If talk fails he fights (Fire Bolt only at Thorgar or Billy; one hourglass use). A lasting Death Ward is on him (Arcana DC 12 spots it, caster unknown): when it triggers, he stays at 1 HP, surrenders and begs for mercy instead of fleeing, and then the party can interrogate him (Persuasion or Intimidation DC 15 for the hourglass power). Bloodied (3 HP or less) he runs for room 9 if the path is clear, taking the hourglass with him, and warns the boss, so room 9 starts with the goblins ready and Nizzik joins that fight.
+- **What he can tell them.** Persuading or intimidating him yields information about the hourglass and nothing else (DC 15, see below). Everything else (the hooded one, the circle, why) he refuses or does not know.
 - **The altar hourglass (pin e).** An hourglass of dark glass and old brass, too fine and too old for a goblin warren, inscribed in a script that makes everyone's vision swim. Ordec got it from Kronnos in their deal and gave it to the goblins to contain escape attempts. It rewinds one round of time for one creature within 60 ft (18 m), the user, an ally or an enemy. It is usable once per long rest, and it also restores all the target's resources, spell slots included, and it only revives a creature that went from conscious to dead within a single round (a creature that lay unconscious a round before dying returns unconscious). Nizzik may use it once in total, in room 6 or in room 9. He swears the sand has never run out. The power stays hidden in session 1 unless the party interrogates Nizzik after the fight (Intimidation or Persuasion DC 15); if they kill him before finding it, or never ask, they learn it later in the campaign. If the party takes it, the hooded one notices it is missing at the next visit (session 2 hook). Rules in `Session 1 Encounters.md`.
 - **Props for dark humor.** His maintenance log reads "Prisoners: still alive. Asked nothing. Said nothing. Good." If the talk goes badly, he fights as a Goblin Warrior with Fire Bolt, Minor Illusion, Healing Word and Death Ward.
 
 ## Mystery threads and the century twist
 
-Session 1 plants five seeds and answers none of them.
+Session 1 plants four seeds and answers none of them.
 
 | Seed | Where | What the players get | What stays hidden |
 |---|---|---|---|
@@ -138,7 +134,6 @@ Session 1 plants five seeds and answers none of them.
 | The faint tavern memory | Room 1, memory cards | Each PC half-remembers a tavern night: a hearth, a fiddler, a round of drinks, a stranger's laugh, no face | Same stranger (Ordec), different taverns, different nights; what the drinks did |
 | The altar hourglass | Room 6, pin e | A strange, old hourglass of brass and dark glass that makes vision swim | That it is an artifact of Kronnos that rewinds one round of time |
 | The seal on the loot | Room 9, pin g | A wax seal with a contract glyph that matches no church | That it is the devil's mark |
-| "Do they dream?" | Room 6, Nizzik | The hooded one's one recurring question | Whether a god or a devil is whispering in their dreams |
 
 Protecting the century twist:
 - No NPC gives a hard duration. Keep every early reference to time vague ("a while", "some time now"). Never say "years" or "century".
@@ -166,7 +161,7 @@ The closing image: the party resting in the camp they built themselves, fire rin
 |---|---|---|
 | Cassian | Leaving the tavern, the stranger reads the page he was copying: "Nice handwriting. We will need it." A guild-ringed hand counts coins at the alley end. | Who in his guild sold him, and what did Ordec want with a scribe? |
 | Emily | The stranger knows her name. Her wild fire flares but the sparks hang in the air like frozen stars. "Beautiful. Exactly what I was looking for." | What stopped her fire, and what does the stranger want from her magic? |
-| Thorgar | Rage will not come, legs will not obey. The stranger kneels: "Is anyone waiting for you?" A wolf howls far off. Someone strips the Fang from his neck. | Why was he chosen, and who now holds the Fang? |
+| Thorgar | Rage will not come: the Fang, which always calms him, calms him now when he needs the fury; legs will not obey. The stranger kneels: "Is anyone waiting for you?" A wolf howls far off. Someone strips the Fang from his neck. | Why was he chosen, and what did the stranger want with the Fang? |
 | Billy | The stranger drinks to his health, the old trick turned on him. Billy prays and nothing answers, Leira's voice silent. A coin spins and never lands. "I heard you were special, reverend." | Why is Leira silent, and how did the stranger know him? |
 
 Level 2 tie (2024 features). The battle flashback is old knowledge returning, which is why the feature wakes up:
@@ -181,13 +176,13 @@ Level 2 tie (2024 features). The battle flashback is old knowledge returning, wh
 Notes:
 - Write one more small flash per session (a smell, a name, a reflex) to keep the mystery dripping.
 - Emily's card shows time magic stopping her wild fire; her Wild Magic subclass at level 3 can pay this off.
-- Thorgar's card ties to his dire wolf trauma and the lost Fang, no direct answer.
-- Billy's card shows Leira silent. The devil masks his disappearance; Leira's reaction is left for a later session.
+- Thorgar's card ties to his dire wolf trauma and the Fang (it is in the gear chest), no direct answer.
+- Billy's card shows Leira silent: he can pray, but the siphon leaves him without the power to reach her. The devil masks his disappearance; Leira's reaction is left for a later session.
 
 **Leveling pace.** Milestone leveling.
 - Level 2 after session 1 and level 3 after session 2.
 - From then on, about one level every two sessions.
-- Each level also marks memory returning, which weakens the soul link. Billy cannot contact Leira until enough memory is back (probably level 3).
+- Each level also marks memory returning, which weakens the soul link. Billy can pray, but the siphon leaves him without the power to reach Leira until enough memory is back (probably level 3).
 - Keep small unexplained flashes (a smell, a name, a reflex) going every session, so the mystery keeps dripping when level-ups space out.
 
 ## Open questions and prep

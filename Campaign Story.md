@@ -15,7 +15,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 2. Price of the deal: Ordec ages at an accelerated rate, paying back the time he won for her.
 3. Ordec did not want to pay. He made a second deal with **the devil**: the devil imprisons Kronnos in Avernus and gives Ordec part of Kronnos's power. Result: Ordec and his wife never age, and the debt is never collected.
 4. In return the devil gets souls to feed on. Ordec abducted the party from different taverns across the realm while they were intoxicated, each on a **different night**, and brought them to the prison.
-5. The prison is a **time bubble**: normal time does not flow inside. The party does not age there.
+5. The prison sits in normal time. The party does not age while held (Ordec's stolen time magic).
 6. Ordec uses stolen time magic from Kronnos to suppress their memories.
 
 ### The pact rules
@@ -38,23 +38,25 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 
 ### Outside time
 - The prison sits in a **forest**, in **summer**. Region and what stands there now are left for session 2; the party has no idea where they are at the end of session 1.
-- **About 100 years** have passed in the world while the party sat in the time bubble. Nothing they remember exists as they knew it: people they knew are dead, places are changed or gone.
+- **About 100 years** have passed in the world while the party was held. Nothing they remember exists as they knew it: people they knew are dead, places are changed or gone.
 - Some organizations, cults, guilds or families may still survive after a century (the syndicate, the thieves' guild, a temple of Leira). Decide per hook; survivors are changed and older.
 - The players still believe weeks or months. Never say a duration in session 1. The 100-year reveal is a later beat.
 - Goblin guards: "this shift's been in my family for generations" is literally true.
+- The goblins are rookies. The guards from the earlier escape attempts died, and the current chieftain is a new one. Goblins are stupid and make mistakes all the time (unlocked gear chest, visible levers).
+- Pip and the skeleton are irrelevant prisoners of the goblins, not part of the pact. Leave them unexplained.
 
 ### Why each PC was chosen
 - **Cassian:** a thieves' guild owed Ordec a favor, and Cassian was offered up as payment. Ties to his guild past and the lost love/best friend thread (who in the guild sold him?).
 - **Emily:** wild magic. Raw, untamed power is the richest feed for the devil. Her surge that blinded the lieutenant's son drew attention.
 - **Thorgar:** lone wanderer. No tribe, no one to miss him, easy to take.
-- **Billy:** Leira's bargain. Leira's lightning marked his soul, which made it potent. Ordec took him **years later**, not right after the bargain. Ordec was born well before the lightning, so no time-travel trick is needed. In the gap Billy served Leira (as her cleric). No link between Leira and Kronnos is needed. Ordec simply ran into him in a tavern by chance and recognised a potent, marked soul. Leira is unaware of Billy's location: the devil masks his disappearance with a **false death** (Leira and the world believe Billy died). Staging details and Leira's reaction come later. Billy cannot contact Leira until he regains enough memory (probably level 3).
+- **Billy:** Leira's bargain. Leira's lightning marked his soul, which made it potent. Ordec took him **years later**, not right after the bargain. Ordec was born well before the lightning, so no time-travel trick is needed. In the gap Billy served Leira (as her cleric). No link between Leira and Kronnos is needed. Ordec simply ran into him in a tavern by chance and recognised a potent, marked soul. Leira is unaware of Billy's location: the devil masks his disappearance with a **false death** (Leira and the world believe Billy died). Staging details and Leira's reaction come later. Billy can pray to Leira, but the soul siphon drains his power, so he cannot reach her until he regains enough memory (probably level 3).
 
 ### How memories return
 - **Memory events = level-ups.** Memories return usually at the **end of a session**, or at the **end of a storyline** the GM builds. Each return is a level-up: the players remember past experiences and regain powers.
-- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2. Escape history: the **first** escape succeeded (they built a camp near the cave and were later retaken; how is open). The **second** escape, by the same route, is the shared memory: Ordec anticipated it, and a hooded stranger (Ordec) raised a hand, cast a weird spell, and everything went black. The party was recaptured and the memory spell re-cast. Session 1 is the **third** escape, much faster than the last two. Individual memory cards add private detail.
+- The first return is session 1: **escaping the prison** (cave mouth) gives the first memory and level 2. Escape history: the **first** escape succeeded (they built a camp near the cave and were retaken while asleep there). The **second** escape, by the same route, is the shared memory: Ordec anticipated it, and a hooded stranger (Ordec) raised a hand, cast a weird spell, and everything went black. The party was recaptured and the memory spell re-cast. Session 1 is the **third** escape, much faster than the last two. Individual memory cards add private detail.
 - Each return also weakens the soul link slightly (it never breaks fully) and may shrink soul-glow.
 - Between events, small unexplained flashes (a smell, a name, a reflex) keep the mystery going.
-- Link to Billy: he cannot contact Leira until enough memory is back (probably level 3).
+- Link to Billy: he can pray, but the siphon leaves him without the power to reach Leira until enough memory is back (probably level 3).
 
 ### Endgame
 - Free Kronnos and live to tell the tale.
@@ -76,7 +78,7 @@ Source of truth for the plot. `session1/Session 1 GM Notes.md` carries a short v
 
 ## TODO
 1. **Soul-glow details and hunter encounters.** Effect chosen (see above). Still to design: devil servant types, encounter tiers by level, how the glow can be hidden, any extra costs (tithe, debt die, bargain whispers were considered).
-2. **Billy and Leira (later session).** Leira's reaction and how the false death was staged are **deliberately left for later**. Both get revealed when Leira and Billy interact again. Billy **cannot contact Leira** until enough memory is regained, probably **level 3** (where subclasses are introduced). Still to decide before then: how Billy's divine spells keep working while he cannot reach her (assume yes, as in session 1), and what the whispered voice on his memory card is.
+2. **Billy and Leira (later session).** Leira's reaction and how the false death was staged are **deliberately left for later**. Both get revealed when Leira and Billy interact again. Billy **cannot contact Leira** until enough memory is regained, probably **level 3** (where subclasses are introduced). Still to decide before then: how Billy's divine spells keep working while he cannot reach her (assume yes, as in session 1).
 3. **Devil's power grab, details.** Which of Kronnos's powers does it take (time, debt, oaths)? How much does it already hold? What does it do with them, and what is the danger if Kronnos stays imprisoned long (e.g. devil can rewrite contracts or time)? Does Ordec realise?
 4. **What survives 100 years.** Which organizations, places and legacies persist (Emily's syndicate, Cassian's guild, Thorgar's tribe, Leira's temples)? Design per PC, plus the world as it is now (map, politics, tech).
 5. **Ssethkorr's look and fight.** Chain Devil base (CR 8). Look idea: a gaunt ledger-clerk figure with chains for fingers that clink like coins. Add a Kronnos-power twist (e.g. time-slowing chains, one reaction rewind) and plan hunter servants (barbed devils, imps) for earlier levels.
