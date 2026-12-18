@@ -21,8 +21,8 @@ About 4.5 to 5 hours of scenes, from waking in a cell, through the cave mouth, t
 | Beat | Rooms | Time | Payoff |
 |---|---|---|---|
 | 1. Wake-up | 1 | 30 min | Premise, strangers in a cell, first memory flash |
-| 2. Break out, hall and side cells | 1, 4, 2, 3 | 45 min | The "please don't die" gambit, the dying prisoner's warning, first comedy |
-| 3. Guard room | 5 | 60 min | Gear, the key, the goblins' rules sheet |
+| 2. Break out, hall and side cells | 1, 4, 2, 3 | 45 min | The "please don't die" gambit, their gear in the hall chest, the dying prisoner's warning, first comedy |
+| 3. Guard room | 5 | 60 min | The key, the goblins' rules sheet |
 | 4. Detours | 7, 8, 6 | 30 to 60 min | Nizzik the shaman, the altar hourglass |
 | 5. Chief's den | 9 | 60 min | Boss encounter, the slip, the seal on the loot |
 | 6. Cave mouth | 10 | 30 to 40 min | First night outside, exit flashback, level 2 |
@@ -41,9 +41,9 @@ Goals:
 | # | Room | What is in it |
 |---|---|---|
 | 1 | Cell A | Party start: three straw beds, a bucket, scratched wall |
-| 2 | Cell B | The dying prisoner, straw, two rats |
+| 2 | Cell B | The dying prisoner, straw |
 | 3 | Cell C | A skeleton and a goblin-made sign |
-| 4 | Cell-block hall | Guard table, two stools, two torches |
+| 4 | Cell-block hall | Guard table, two stools, two torches, the party's gear chest |
 | 5 | Guard room | Three bunks, table, weapon rack, barrels |
 | 6 | Shaman's den | Locked door, chalk circle, altar, bone totems |
 | 7 | Larder and kitchen | Firepit, cauldron, shelves, crates |
@@ -74,7 +74,8 @@ Each room has one job: give the players something to try, something to find, or 
 
 ### Rooms 4, 2, 3: hall and side cells
 - Two goblins argue over whose turn it is to feed "the meat", and they are not careful about who is listening. Optional clue: one mutters that this shift has been in his family for generations (literally true).
-- Cell B: a dying prisoner, wasted and cheerful in a ghastly way, who insists it has been "a few weeks" and is unreliable about time. He knows the guard routines and the larder, and cannot walk far. His name is **Pip**. If the party frees him he dies in their arms, urging them: "Get out of here before he returns!" The "he" is Ordec (details in `Session 1 Encounters.md`). Leaving him costs nothing mechanically.
+- The party's stripped gear sits in a chest against the east wall of the hall (10,11), a few steps from the cells. Everyone's own gear returns when they open it; the two guards stand between them and it.
+- Cell B: a dying prisoner, wasted and cheerful in a ghastly way, who insists it has been "a few weeks" and is unreliable about time. He lies on the straw bed and does not move at all. He knows the guard routines and the larder. His name is **Pip**. If the party frees him he dies in their arms, urging them: "Get out of here before he returns!" The "he" is Ordec (details in `Session 1 Encounters.md`). Leaving him costs nothing mechanically.
 - Cell C: a skeleton, and a sign on the bars reading "RESTING. DO NOT FEED." The goblins have checked three times.
 
 ### Room 5, Guard room
@@ -84,13 +85,13 @@ Each room has one job: give the players something to try, something to find, or 
 
 ### Rooms 7 and 8: larder and cistern
 - The larder has rations and small loot. Nothing here is essential.
-- The cistern drain grate (pin f) is bolted from outside. Moonlight shows at the far end of a 30 ft pipe. It is a tease: the outside is real, and not yet reachable.
+- The cistern drain grate (pin f) is bolted from outside. Moonlight shows at the far end of a 30 ft pipe. It is a tease: the outside is real, and not yet reachable. Warm summer air smells of resin and cut grass, and crickets can be heard. Thick tree roots have grown through the pipe and grate, far too thick for a few weeks (physical wrongness; do not explain). A Small character (Cassian) can crawl the pipe and look out: a patch of forest, fireflies, stars. He cannot open the grate, so no shortcut, and the narrow gap through the roots is too tight to pass. This previews the exit and the flashback.
 
 ## Memory flashes to hand out
 
 One per player, spread across rooms.
 - Room 1: the tavern fragments (spilled ale, tallow smoke, a stranger's laugh, no face), each in a different place.
-- Room 5, at the weapon rack: a character's hands move before they decide to.
+- Room 4, at the gear chest: a character's hands move before they decide to.
 - Room 6, at the altar hourglass: vision swims, and a word sits on the tip of the tongue.
 - Room 9, at the boss's slip: one player hears a voice say "sleep now."
 

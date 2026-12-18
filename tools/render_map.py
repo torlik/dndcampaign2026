@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 U = 96            # drawing tile size (2x supersample)
 OUT_S = 48        # final tile size
-TOP, BOT = 150, 170
+TOP, BOT = 150, 300
 
 FLOOR = {'.': (201, 194, 178), ',': (170, 144, 106), '~': (96, 142, 170), '_': (40, 78, 54)}
 ROCK = (30, 28, 26)
@@ -17,7 +17,7 @@ WOOD = (122, 84, 48)
 WOOD_D = (74, 48, 26)
 WOOD_L = (160, 116, 70)
 STEEL = (170, 176, 184)
-FURN = set('TbhBKcosrPFCSAtH$RpG*')
+FURN = set('TbhBKcosrPFCSAtH$RpG*x')
 MERGE = set('TbhBKcRpSH$')
 
 
@@ -50,7 +50,7 @@ def parse(path):
             continue
         if line.strip() == 'grid:':
             cur = 'grid'
-        elif line.strip().endswith(':') and line.strip()[:-1] in ('rooms', 'pins', 'decor'):
+        elif line.strip().endswith(':') and line.strip()[:-1] in ('rooms', 'pins', 'decor', 'tokens'):
             cur = line.strip()[:-1]
             sections[cur] = []
         elif ':' in line:
@@ -388,7 +388,7 @@ def f_grate(d, b, rng, sh):
 
 
 DRAW = {'T': f_table, 'b': f_bench, 'h': f_shelf, 'B': f_straw, 'K': f_bunk, 'c': f_crate, 'o': f_barrel,
-        's': f_stool, 'r': f_rat, 'P': f_pillar, 'F': f_fire, 'C': f_cauldron, 'S': f_skeleton, 'A': f_altar,
+        's': f_stool, 'x': f_crate, 'r': f_rat, 'P': f_pillar, 'F': f_fire, 'C': f_cauldron, 'S': f_skeleton, 'A': f_altar,
         't': f_totem, 'H': f_throne, '$': f_loot, 'R': f_rack, 'p': f_planks, 'G': f_grate}
 
 
@@ -522,6 +522,9 @@ def render(path, player):
                 cs = [t[0] for t in tiles]; rs = [t[1] for t in tiles]
                 comps.append((k, min(cs), min(rs), max(cs), max(rs)))
 
+    if player:   # moving creatures (rats) are placed as tokens by the GM; the skeleton is a static prop and stays
+        comps = [cp for cp in comps if cp[0] != 'r']
+
     def cbox(cp):
         k, c0, r0, c1, r1 = cp
         return (c0 * U, r0 * U + TOP, (c1 + 1) * U, (r1 + 1) * U + TOP)
@@ -635,6 +638,16 @@ def render(path, player):
     # labels (GM)
     if not player:
         fr, fb = font(38, True), font(34, True)
+        PROP = {'T': 'table', 'b': 'bench', 'h': 'shelf', 'B': 'bed', 'K': 'bunk', 'c': 'crate', 'o': 'barrel', 's': 'stool',
+                'r': 'rat', 'P': 'pillar', 'F': 'firepit', 'C': 'cauldron', 'S': 'skeleton', 'A': 'altar', 't': 'totem',
+                'H': 'throne', 'x': 'gear chest', '$': 'loot', 'R': 'rack', 'p': 'planks', 'G': 'grate'}
+        fp = font(26, True)
+        for cp in comps:
+            if cp[0] in PROP:
+                b = cbox(cp)
+                pinned = any(cp[1] <= int(q[1].split(',')[0]) <= cp[3] and cp[2] <= int(q[1].split(',')[1]) <= cp[4] for q in sec.get('pins', []))
+                d.text(((b[0] + b[2]) / 2, (b[1] + b[3]) / 2 + (36 if pinned else 0)), PROP[cp[0]], font=fp, fill=(255, 250, 230),
+                       anchor='mm', stroke_width=4, stroke_fill=(15, 12, 10))
         for row in sec.get('rooms', []):
             n, pos = row[0], row[1]; c, r = map(int, pos.split(',')); x, y = ctr(c, r)
             d.ellipse([x - 28, y - 28, x + 28, y + 28], fill=(20, 18, 16), outline=(244, 236, 214), width=4)
@@ -643,14 +656,23 @@ def render(path, player):
             l, pos = row[0], row[1]; c, r = map(int, pos.split(',')); x, y = ctr(c, r)
             d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=(196, 40, 30), outline=(252, 244, 236), width=4)
             d.text((x, y), l, font=fb, fill=(255, 255, 255), anchor='mm')
+        TOK = {'G': (88, 140, 62), 'Gz': (88, 140, 62), 'Gd': (88, 140, 62), 'B': (160, 52, 42), 'N': (120, 70, 150), 'Pip': (200, 190, 150)}
+        ft = font(26, True)
+        for row in sec.get('tokens', []):
+            l, pos = row[0], row[1]; c, r = map(int, pos.split(',')); x, y = ctr(c, r)
+            d.ellipse([x - 30, y - 30, x + 30, y + 30], fill=TOK.get(l, (88, 140, 62)), outline=(250, 246, 232), width=4)
+            d.text((x, y), l, font=ft, fill=(255, 255, 255), anchor='mm', stroke_width=2, stroke_fill=(20, 20, 20))
         y = H * U + TOP + 22
         rooms = sec.get('rooms', [])
         half = (len(rooms) + 1) // 2
-        d.text((32, y), '   '.join(f"{r[0]} {r[2]}" for r in rooms[:half]), font=font(24), fill=(170, 162, 142))
-        d.text((32, y + 34), '   '.join(f"{r[0]} {r[2]}" for r in rooms[half:]), font=font(24), fill=(170, 162, 142))
+        for i, r in enumerate(rooms):
+            col, row = divmod(i, half)
+            d.text((32 + col * (WIDTH // 2), y + row * 32), f"{r[0]} {r[2]}: {r[3] if len(r) > 3 else ''}", font=font(22), fill=(170, 162, 142))
         pins = sec.get('pins', [])
-        d.text((32, y + 68), 'Pins: ' + '   '.join(f"{p[0]} {p[2]}" for p in pins[:4]), font=font(22), fill=(200, 120, 110))
-        d.text((32, y + 98), '         ' + '   '.join(f"{p[0]} {p[2]}" for p in pins[4:]), font=font(22), fill=(200, 120, 110))
+        d.text((32, y + half * 32 + 12), 'Pins: ' + '   '.join(f"{p[0]} {p[2]}" for p in pins[:4]), font=font(22), fill=(200, 120, 110))
+        d.text((32, y + half * 32 + 44), '         ' + '   '.join(f"{p[0]} {p[2]}" for p in pins[4:]), font=font(22), fill=(200, 120, 110))
+        if sec.get('tokens'):
+            d.text((32, y + half * 32 + 80), 'Enemy start positions (4 PCs): G goblin warrior, Gz asleep, Gd drunk, B Goblin Boss, N Nizzik, Pip dying prisoner (lies on the bed, never moves). 5 PCs: add 1 warrior in rooms 4, 5 and 9.', font=font(22), fill=(150, 190, 120))
     if player:
         img = img.crop((0, 0, WIDTH, HEIGHT - BOT + 30)); HEIGHT = img.size[1]
     final = img.convert('RGB').resize((WIDTH * OUT_S // U, HEIGHT * OUT_S // U), Image.LANCZOS)

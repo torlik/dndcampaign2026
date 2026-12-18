@@ -4,10 +4,10 @@ Rules: 2024 (5.5e). Party: 4 level-1 PCs (Cassian Rogue, Emily Sorcerer, Thorgar
 
 ## Starting gear
 
-All gear is stripped and dumped in a chest in room 5 (guard room). Spells and cantrips work from turn one.
+All gear is stripped and dumped in a chest in room 4 (cell-block hall), a few steps from the cells, at (10,11) on the east wall. Spells and cantrips work from turn one.
 - Opening: no weapons, no tools. Thorgar can still Rage (unarmed strike 1 + Str, +2 Rage damage).
 - Cell escape without tools: bone/nail for the hinge (room 1, pin b, DC 12), or the "please don't die" gambit (Deception DC 10).
-- Room 5 chest: everyone's own gear returns. This is the payoff beat, plus Billy/Cassian/Thorgar "hands move first" flash at the weapon rack.
+- Room 4 chest: everyone's own gear returns. This is the payoff beat, plus a "hands move first" flash when a PC grips their own weapon. The two hall guards stand between the party and the chest.
 - Rack extras: short sword, 2 daggers, shortbow + 12 arrows (spare for Emily or the prisoner).
 
 ## Initiative notes
@@ -38,6 +38,7 @@ Use Goblin Warrior stats, HP 7. Replace Shortbow with **Fire Bolt** (+4, 120 ft,
 
 ### Dying prisoner (room 2)
 Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cannot fight or walk far. Name: **Pip**. Cracked voice, cheerful in a ghastly way, insists it has been "a few weeks, maybe".
+- **Position:** lies on the straw bed in the back of Cell B (map (1,11)) and does not move at all. He cannot stand, walk or be questioned at length.
 - **If left alone:** he lingers, and the party can talk to him for a short while (guard routines, the larder, "a few weeks").
 - **If freed** (chains off, door opened, or healed and carried): he dies within a minute, in the party's arms.
 - **Dying words:** "Get out of here before he returns!" Say nothing more. "He" is Ordec himself (GM knows; players only hear "he"). No durations, never Kronnos.
@@ -46,7 +47,7 @@ Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cann
 ## Encounter 1 — Hall guards (room 4) · Low
 
 **Setup.** 2 Goblin Warriors at the guard table (cols 8-9, row 13; stools at (10,13) and (8,14)). One is half asleep (disadvantage on Perception checks against Stealth; ambush gets surprise on him only). Wall torches at (10,4) and (10,15); hall is lit.
-**Cover.** Table = half cover. Two stools = difficult terrain.
+**Cover.** Table = half cover. Two stools = difficult terrain. Gear chest at (10,11), unlocked, holds the party's own gear.
 **Behavior.**
 - Round 1: awake goblin shouts and fires the shortbow from behind the table. Sleeper wakes at start of round 2.
 - Hits Cassian or Emily first (softest AC). Retreats toward room 5 when one falls, and shouts to wake the guard room.
@@ -57,21 +58,22 @@ Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cann
 
 ## Encounter 2 — Guard room (room 5) · Moderate
 
-**Setup.** 4 Goblin Warriors. One asleep on a bunk (3 bunks along the walls), one drunk (disadvantage on attacks and Perception, speaks Common badly, shares rumors for a drink), two awake around the table at the center (cols 15-17, rows 11-13). Barrels at (17,15),(18,15) (rolled over = difficult terrain for 1 turn). Weapon rack on the north wall, chest next to the rack with party gear. Key on nail (d) at (15,8), by the north door; Perception DC 10, or a thief can pick the shaman's lock (DC 12, thieves' tools).
+**Setup.** 4 Goblin Warriors. One asleep on a bunk (3 bunks along the walls), one drunk (disadvantage on attacks and Perception, speaks Common badly, shares rumors for a drink), two awake around the table at the center (cols 15-17, rows 11-13). Barrels at (17,15),(18,15) (rolled over = difficult terrain for 1 turn). Weapon rack on the north wall. Key on nail (d) at (15,8), by the north door; Perception DC 10, or a thief can pick the shaman's lock (DC 12, thieves' tools).
 **Cover.** Table = half cover (large). Bunks = half cover.
 **Approaches.**
-- *Stealth.* Cassian (Stealth +7) can sneak to the chest and nail. Group check DC 11 vs passive Perception 9 on awake goblins. Asleep goblin: no check.
+- *Stealth.* Cassian (Stealth +7) can sneak to the nail. Group check DC 11 vs passive Perception 9 on awake goblins. Asleep goblin: no check.
 - *Lure.* Noise at the east passage draws two out into the cave corridor (row 12, one square wide) where the party can fight them one at a time.
 - *Fight.* Brawl, Thorgar blocks the west door (11,12) with Rage. Emily Fire Bolt through the doorway.
 **Behavior.** Awake goblins throw stools, argue over who gets the party's "good boots" mid-fight. Drunk one hits an ally 25% of the time (roll d4: on 1, attacks nearest goblin). If two fall, the others flee east to room 9 and warn the chief (room 9 starts alert, but no surprise-based changes).
-**Loot.** Gear chest (party stuff). Rules sheet on wall: "1. NO KILLING. 2. NO TALKING ABOUT BEFORE. 3. NO KILLING (SERIOUS)." Small coin purse: 12 sp + 8 gp split.
-**Memory flash.** At the rack: one PC's hands move before they decide. Give to the player whose class fits the weapon they grab (Thorgar's axe, Cassian's blade).
+**Loot.** Rules sheet on wall: "1. NO KILLING. 2. NO TALKING ABOUT BEFORE. 3. NO KILLING (SERIOUS)." Small coin purse: 12 sp + 8 gp split.
+**Memory flash.** At the gear chest in room 4, when a PC grips their own weapon: their hands move before they decide. Give it to the first player who takes their gear, or the player whose class fits best (Thorgar's axe, Cassian's blade).
 **Adjust.** 5 PCs: 5 Warriors (still moderate).
 
 ## Encounter 3 — Larder and cistern (rooms 7, 8) · Exploration
 
 Room 7 (cols 12-19, rows 17-21): firepit/cauldron at (13,19). Rations, small loot, 25 gp in scattered coin, wine jug. A clay jar holds goblin stew (Poison DC 10 Con save if eaten; party will probably not).
 Room 8 (cols 3-10, rows 20-22): knee-deep water = difficult terrain, plank walkway along the north side. Drain grate at (3,21) bolted from outside: cannot be opened from inside. A 30 ft pipe runs to a moonlit opening too narrow for Medium PCs; Cassian could crawl (Small). Tease only: outside is real, not yet reachable. Nothing essential.
+**Roots and forest glimpse.** Thick tree roots have grown through the pipe and the grate, far too thick for a few weeks (do not explain). Warm summer air, crickets and the smell of resin come through. A Small character (Cassian) can crawl the 30 ft pipe (Athletics or Acrobatics DC 8, no roll needed for a plain crawl) and look out: a patch of forest, fireflies, stars. He cannot open the grate and the gap through the roots is too tight to pass, so no shortcut. It previews the exit and the flashback.
 **Hazard (optional).** Algae planks: DC 10 Dex save or fall in, drops a torch or soaks gear (no mechanical loss).
 
 ## Encounter 4 — Shaman's den (room 6) · Social
