@@ -36,8 +36,12 @@ Use Goblin Warrior stats, HP 7. Replace Shortbow with **Fire Bolt** (+4, 120 ft,
 
 > Goblin Warrior and Boss checked against the 2024 Monster Manual (pp. 142-143). Option: swap a Warrior for a Goblin Minion (CR 1/8, AC 12, HP 7, dagger +4 1d4+2) to soften fights.
 
-### Cheerful prisoner (room 2)
-Commoner (MM 2024). AC 10, HP 4 (1d8), Init +0, CR 0. Club only, Training trait (Advantage on one skill). Does not fight. Name TBD (suggest **Pip Thistledown**, a Halfling-ish human or gnome "merchant"). Always says "a few weeks, maybe". Will follow, will not fight.
+### Dying prisoner (room 2)
+Commoner (MM 2024), already at 1 HP and wasting away. AC 10, Init +0, CR 0. Cannot fight or walk far. Name TBD (placeholder **Pip Thistledown**). Cracked voice, cheerful in a ghastly way, insists it has been "a few weeks, maybe".
+- **If left alone:** he lingers, and the party can talk to him for a short while (guard routines, the larder, "a few weeks").
+- **If freed** (chains off, door opened, or healed and carried): he dies within a minute, in the party's arms.
+- **Dying words:** "Get out of here before he returns!" Say nothing more. Who "he" is stays open (the hooded one, the devil, a guard: let the players guess). No durations, never Kronnos.
+- Leaves a small prop on the body: a worn tally of scratches on his forearm or a bent nail, far too many to count quickly.
 
 ## Encounter 1 — Hall guards (room 4) · Low
 
@@ -116,7 +120,7 @@ Milestone leveling, no XP awarded. Party reaches level 2 at the cave mouth. Enco
 
 - [ ] Print GM map; print player map for the table (or share screen).
 - [ ] Print 4 memory cards (`Session 1 Memory Cards.txt`, Hungarian).
-- [ ] Name the cheerful prisoner (placeholder: Pip Thistledown).
+- [ ] Name the dying prisoner (placeholder: Pip Thistledown).
 - [ ] Pick the closing image.
 - [ ] Decide: does the clock start if the altar hourglass is taken? Suggested yes: hooded rider appears in session 2.
 - [ ] Confirm Ordec Vail as name.

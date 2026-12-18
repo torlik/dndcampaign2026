@@ -21,7 +21,7 @@ About 4.5 to 5 hours of scenes, from waking in a cell to stepping out of the cav
 | Beat | Rooms | Time | Payoff |
 |---|---|---|---|
 | 1. Wake-up | 1 | 30 min | Premise, strangers in a cell, first memory flash |
-| 2. Break out, hall and side cells | 1, 4, 2, 3 | 45 min | The "please don't die" gambit, the cheerful prisoner, first comedy |
+| 2. Break out, hall and side cells | 1, 4, 2, 3 | 45 min | The "please don't die" gambit, the dying prisoner's warning, first comedy |
 | 3. Guard room | 5 | 60 min | Gear, the key, the goblins' rules sheet |
 | 4. Detours | 7, 8, 6 | 30 to 60 min | Nizzik the shaman, the altar hourglass |
 | 5. Chief's den | 9 | 60 min | Boss encounter, the slip, the seal on the loot |
@@ -40,7 +40,7 @@ Goals:
 | # | Room | What is in it |
 |---|---|---|
 | 1 | Cell A | Party start: three straw beds, a bucket, scratched wall |
-| 2 | Cell B | The cheerful prisoner, straw, two rats |
+| 2 | Cell B | The dying prisoner, straw, two rats |
 | 3 | Cell C | A skeleton and a goblin-made sign |
 | 4 | Cell-block hall | Guard table, two stools, two torches |
 | 5 | Guard room | Three bunks, table, weapon rack, barrels |
@@ -73,7 +73,7 @@ Each room has one job: give the players something to try, something to find, or 
 
 ### Rooms 4, 2, 3: hall and side cells
 - Two goblins argue over whose turn it is to feed "the meat", and they are not careful about who is listening. Optional clue: one mutters that this shift has been in his family for generations (literally true).
-- Cell B: a cheerful prisoner who insists it has been "a few weeks" and is unreliable about time. He knows the guard routines and the larder, will follow the party, and will not fight. Leaving him behind costs nothing.
+- Cell B: a dying prisoner, wasted and cheerful in a ghastly way, who insists it has been "a few weeks" and is unreliable about time. He knows the guard routines and the larder, and cannot walk far. If the party frees him he dies in their arms, urging them: "Get out of here before he returns!" (details in `Session 1 Encounters.md`). Leaving him costs nothing mechanically.
 - Cell C: a skeleton, and a sign on the bars reading "RESTING. DO NOT FEED." The goblins have checked three times.
 
 ### Room 5, Guard room
@@ -179,7 +179,7 @@ Notes:
 ## Open questions and prep
 
 - [ ] Proofread the Hungarian opening (draft).
-- [ ] Name the cheerful prisoner in Cell B (placeholder: Pip Thistledown).
+- [ ] Name the dying prisoner in Cell B (placeholder: Pip Thistledown).
 - [ ] Pick the closing image for the cave mouth.
 - [ ] Decide what happens if the party takes the altar hourglass: does the clock start? Suggested yes: hooded rider appears in session 2.
 - [ ] Confirm Ordec Vail as the name, or replace it.
