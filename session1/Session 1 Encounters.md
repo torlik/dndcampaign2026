@@ -141,6 +141,27 @@ No combat. A clearing about a quarter mile from the cave mouth, not on the map. 
 
 **Closing image.** The party resting in the camp they built themselves: fire ring lit again, the old tree overhead, weapons laid out, the forest breathing around them, and no memory of building any of it. End there, not on a decision.
 
+## Side quest — The boy and the wolves (optional) · Moderate
+
+Optional coda after the long rest at the old camp, or the opener for session 2. The closing image (party resting at the camp they built) still comes first; run this only when the table has time and energy.
+
+**Hook.** At dawn, when the party wakes, a boy of about ten stands at the edge of the clearing, scratched, shaking, clutching a hatchet too big for him. **Tobin.** He was out with his father **Harlan**, a charcoal burner, checking snares when wolves hit them at dusk. Tobin ran, Harlan did not. He has been lost in the dark ever since and followed the glow of their fire. He begs for help and says his father will pay: "He keeps coins in the stove tin. He'll give you whatever he has, he always says a debt is a debt." He will not leave the party's side. If refused, he goes after Harlan alone (guilt beat; the party can still change its mind).
+**Playing Tobin.** Brave, talkative, frightened. He knows the woods near his home but not here: his father forbids this side of the hill, "the old holes where the goblin folk live, nobody goes there". He is unsurprised by the cave and the camp, and does not know who built it. He shies away from the Boss's corpse if it is there. Do not let him explain the time gap: he only knows what he has always heard.
+**Tracking.** Tobin points the way, roughly half a mile through the trees. Survival DC 10 follows drag marks and blood; Perception DC 12 spots a wolf trailing the party (it shadows, then circles). Failure only costs time and Surprise for the wolves.
+
+**The scene.** A small clearing with a charcoal burner's hut (stone-and-turf, low roof) and a smoldering clamp. **Harlan** is wedged on the roof of the hut with a broken leg and a bloody forearm, 4 HP, holding the wolves off with a burning brand. **3 Wolves** circle the hut. A fourth lies dead near the door.
+- Wolves (2024 Monster Manual, p. 375): Medium Beast, Unaligned, CR 1/4. AC 12, Initiative +2 (12), HP 11 (2d8+2), Speed 40 ft. STR 14 (+2) DEX 15 (+2) CON 12 (+1) INT 3 (-4) WIS 12 (+1) CHA 6 (-2). Skills Perception +5, Stealth +4. Senses Darkvision 60 ft., Passive Perception 15. **Pack Tactics:** Advantage on attack rolls against a creature if at least one of the wolf's allies is within 5 ft of it and not Incapacitated. **Bite.** Melee +4, reach 5 ft, 5 (1d6+2) piercing; a Medium or smaller target has the Prone condition (no save).
+- Wolves are real animals, not goblins: no knock-out rule, and they can kill. Keep the first bites light and the pack's fear visible: they flee at half HP, or if a PC makes a big show (Intimidation or Animal Handling DC 12 as a free action once per fight with fire or a roar).
+- Terrain: hut roof (half cover from the ground), a woodpile (difficult terrain), a smoldering charcoal clamp 15 ft from the hut: bright light, and 1d4 fire if a creature is shoved into it (DC 11 Dex save).
+- **Thorgar** knows wolves: his dire wolf trauma shows (card). Let him choose to freeze, rage or lead the charge; no mechanical penalty, just the beat.
+- Optional easy mode: drop to 2 Wolves.
+
+**Rescue.** Harlan needs setting and binding: a Medicine DC 10 stabilizes his leg, and Billy's healing (Cure Wounds, Healing Word or a potion if the party looted them in room 9) brings him up. He cannot walk far, so Tobin and the party carry him to the hut.
+
+**Reward.** Harlan is gruff and grateful. He pays what he has from the stove tin: **30 gp** in old, worn silver and copper, plus a **Potion of Healing** he kept for emergencies. If a PC hands him a coin of their own, he turns it over: "Never seen this king." (A time clue; never explain, no number.) He knows the nearest village is a half day east and offers to guide them there next day. Hook for session 2: they will want food, news, a map and answers about where they are.
+**Wrongness.** Harlan calls the prison "the hill with the holes" and repeats a local story that goblin folk and "something that eats the hours" have lived there since before his grandfather. Do not say Kronnos. He has never seen a hooded stranger. He does not know Pip.
+**Ordec.** Nothing hunts them yet. If a PC thinks to ask, the woods feel completely ordinary: no omen.
+
 ## Leveling
 
 Milestone leveling, no XP awarded. Party reaches level 2 at the cave mouth. Encounter sizes were picked with the 2024 XP budget (hall and guard room low, boss moderate for 4 level-1 PCs), used only for difficulty.

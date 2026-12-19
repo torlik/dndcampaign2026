@@ -104,6 +104,18 @@ Boss's corpse if he escaped uncaught. Each PC may notice one small detail that i
 Safe long rest. Closing image: the party at the camp they built, fire lit, old tree overhead. End there, no decision.
 
 =====================================================================
+SIDE QUEST (optional, after the long rest or session 2 opener): THE BOY AND THE WOLVES
+=====================================================================
+Hook: at dawn a boy (~10), TOBIN, stands at the clearing edge, scratched, holding a big hatchet. Wolves hit him and his father HARLAN (charcoal burner) at dusk while checking snares. Tobin ran. "Father will pay: coins in the stove tin, a debt is a debt." Refused = he goes alone. Brave, talkative; shies away from the Boss's corpse. Knows only what he has always heard (no time explanations).
+Way: half a mile, Survival DC 10 (drag marks, blood), Perception DC 12 spots a wolf shadowing them. Failure = lost time and the wolves get Surprise.
+Scene: charcoal burner's hut (stone and turf, low roof), smoldering clamp 15 ft away (bright light; shoved in = DC 11 Dex, 1d4 fire), woodpile = difficult terrain. HARLAN on the roof, broken leg, bloody arm, 4 HP, fending off wolves with a burning brand. 3 WOLVES circle; a 4th lies dead by the door. Easy mode: 2 wolves.
+WOLF (MM 2024 p. 375): Medium Beast, CR 1/4. AC 12, Init +2 (12), HP 11 (2d8+2), Speed 40. STR 14 DEX 15 CON 12 INT 3 WIS 12 CHA 6. Perception +5, Stealth +4, Darkvision 60, PP 15. Pack Tactics: Advantage on attacks vs a creature if a wolf ally (not Incapacitated) is within 5 ft of it. Bite: +4, 5 (1d6+2) piercing, Medium or smaller = Prone (no save).
+Wolves are animals: NO knock-out rule, they can kill. Flee at half HP, or from a big show (Intimidation/Animal Handling DC 12, once per fight, with fire or a roar). Thorgar: dire wolf trauma beat (freeze, rage or lead), no mechanical penalty.
+Rescue: Medicine DC 10 stabilizes the leg; healing (Cure Wounds, Healing Word, potion) brings him up. Carry him into the hut.
+REWARD: 30 gp in old worn silver and copper + a Potion of Healing. A PC coin: "Never seen this king." (time clue, no number). Harlan guides them next day to the VILLAGE, half a day east: food, news, a map, answers (session 2 hook).
+Wrongness: Harlan calls the prison "the hill with the holes"; goblin folk and "something that eats the hours" lived there since before his grandfather. Never say Kronnos. He has never seen a hooded stranger, does not know Pip. Woods feel ordinary: no Ordec, no omen.
+
+=====================================================================
 SECRETS (do not reveal)
 =====================================================================
 - Escape history: 1st escape succeeded (camp), they were found asleep and retaken. 2nd escape (the flashback): hooded Ordec waited at the cave mouth. Tonight is the 3rd, much faster, so he is not ready.
